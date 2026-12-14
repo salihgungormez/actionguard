@@ -8,4 +8,4 @@ See [installation](docs/INSTALLATION.md), [Go API](docs/GO-API.md), [SDK](docs/S
 
 No Go/npm package has been published yet. The local module path is experimental. Licensed under the Apache License, Version 2.0. Imported accepted source provenance is in `provenance/IMPORTED-SOURCES.json`. Native references and recovery are separate local Go modules; main-module replace paths resolve them without a custom database or extra coordination service.
 
-Phase4A remains **FAILED, OPEN, UNSEALED**. H1–H5 remain **UNTESTED**. `python3 scripts/benchmark_plan.py plan` prepares a budgeted design space; execution is deliberately blocked by the existing statistical and adapter gates. No long-running campaign was launched.
+Phase4A remains **FAILED, OPEN, UNSEALED**. H1–H5 remain **UNTESTED**. `python3 scripts/benchmark_plan.py plan` prepares a budgeted design space 

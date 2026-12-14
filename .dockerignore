@@ -1,0 +1,5 @@
+evidence
+.dev-secrets
+.git
+*.test
+**/__pycache__

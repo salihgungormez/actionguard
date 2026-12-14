@@ -1,0 +1,1 @@
+{"name":"@actionguard/experimental-client-prototype","private":true,"version":"0.0.0-experimental","type":"module","scripts":{"test":"node --experimental-strip-types --test client.test.mjs"},"engines":{"node":">=23.2.0"}}

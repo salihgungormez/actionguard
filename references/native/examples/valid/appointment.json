@@ -1,0 +1,72 @@
+{
+  "language": "actionguard/v1",
+  "name": "book_appointment",
+  "version": "1",
+  "catalog": "inkwise",
+  "catalog_version": "1",
+  "parameters": [
+    {
+      "name": "artist",
+      "type": "id"
+    },
+    {
+      "name": "start",
+      "type": "instant"
+    },
+    {
+      "name": "end",
+      "type": "instant"
+    }
+  ],
+  "resources": [
+    {
+      "name": "calendar",
+      "kind": "reservations",
+      "key_arity": 1
+    }
+  ],
+  "invariants": [
+    {
+      "kind": "non_overlapping",
+      "resource": "calendar"
+    }
+  ],
+  "operations": [
+    {
+      "kind": "read_reservations",
+      "resource": "calendar",
+      "keys": [
+        {
+          "op": "param",
+          "name": "artist"
+        }
+      ],
+      "start": {
+        "op": "param",
+        "name": "start"
+      },
+      "end": {
+        "op": "param",
+        "name": "end"
+      }
+    },
+    {
+      "kind": "reserve_interval",
+      "resource": "calendar",
+      "keys": [
+        {
+          "op": "param",
+          "name": "artist"
+        }
+      ],
+      "start": {
+        "op": "param",
+        "name": "start"
+      },
+      "end": {
+        "op": "param",
+        "name": "end"
+      }
+    }
+  ]
+}

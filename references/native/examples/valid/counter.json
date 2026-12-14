@@ -1,0 +1,73 @@
+{
+  "language": "actionguard/v1",
+  "name": "debit_credit",
+  "version": "1",
+  "catalog": "inkwise",
+  "catalog_version": "1",
+  "parameters": [
+    {
+      "name": "account",
+      "type": "id"
+    },
+    {
+      "name": "amount",
+      "type": "int64"
+    }
+  ],
+  "resources": [
+    {
+      "name": "credits",
+      "kind": "counter",
+      "key_arity": 1
+    }
+  ],
+  "invariants": [
+    {
+      "kind": "bounded_counter",
+      "resource": "credits",
+      "max": "1000000"
+    }
+  ],
+  "preconditions": [
+    {
+      "op": "lt",
+      "args": [
+        {
+          "op": "literal",
+          "type": "int64",
+          "value": "0"
+        },
+        {
+          "op": "param",
+          "name": "amount"
+        }
+      ]
+    }
+  ],
+  "operations": [
+    {
+      "kind": "add_counter",
+      "resource": "credits",
+      "keys": [
+        {
+          "op": "param",
+          "name": "account"
+        }
+      ],
+      "delta": {
+        "op": "sub",
+        "args": [
+          {
+            "op": "literal",
+            "type": "int64",
+            "value": "0"
+          },
+          {
+            "op": "param",
+            "name": "amount"
+          }
+        ]
+      }
+    }
+  ]
+}

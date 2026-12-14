@@ -1,0 +1,98 @@
+{
+  "go.mod": {
+    "source": "actionguard-experiments/core-v1/go.mod",
+    "original_sha256": "3285c4320f46772da56fbe2bc93a41e28a8fcfd1e2cb3b35d44ccc50ad18aaf5",
+    "candidate_sha256": "eab2ea01a0b60197d6d140d46f44138f80b4f7c66c99584c31decd0d552a6b50"
+  },
+  "cmd/actionguard-experimental/main.go": {
+    "source": "actionguard-experiments/core-v1/cmd/actionguard-experimental/main.go",
+    "original_sha256": "e04edb279cf43de14f6000e3eeb4d51ad834dae1f4a0e8bf98f23f4f2de3bbc2",
+    "candidate_sha256": "4ddf8549843bd557a96610214dc4069ab7e19f171009f8f26da21efacda630b0"
+  },
+  "transport/native_test.go": {
+    "source": "actionguard-experiments/core-v1/transport/native_test.go",
+    "original_sha256": "1f67f19af25e62022b3b463e0c0e5d18f3ce4d1e8bf03ae9f863a48b220a10ea",
+    "candidate_sha256": "365ca8519d9b025bb33d7280a867ee5fe69f7e7b926f63661e5ff578dc2b5c6a"
+  },
+  "core/owned_restart_test.go": {
+    "source": "actionguard-experiments/core-v1/core/owned_restart_test.go",
+    "original_sha256": "ffa79f5b320b2ed950d0501ba164f4a4819bb8f044fe1ccfc0126792ff229163",
+    "candidate_sha256": "bf02a75ad656b58a4e8d99ae3099e1c3373ad3db15b607b5114f45071d189115"
+  },
+  "core/engine.go": {
+    "source": "actionguard-experiments/core-v1/core/engine.go",
+    "original_sha256": "beb2fa07024acf61f8c537298b28d36037a45105ba649c2fe5908ef5031b4c10",
+    "candidate_sha256": "345bb959cae8fbb67f5e59a06b97167f0bb27db1ef94114cf3dfbd3c8fd65b4d"
+  },
+  "internal/testdb/fixture.go": {
+    "source": "actionguard-experiments/core-v1/internal/testdb/fixture.go",
+    "original_sha256": "452275dc3c0df7b3ba021e9e4259b0d1371d6a96db3248e6d01f06100bb80a4a",
+    "candidate_sha256": "79c4bf75c9d17aa828d4e3b41c90dd805abcf3035bc9aab4d5ca8a7782baafcd"
+  },
+  "corescripts/test_validation.py": {
+    "action": "historical Mac runner omitted/replaced by portable scripts",
+    "original": {
+      "source": "actionguard-experiments/core-v1/corescripts/test_validation.py",
+      "sha256": "417375b6e68cbb90127c002fda781414a5c07b0091ee584d1d533da6f3bf3ff3"
+    }
+  },
+  "corescripts/owned.py": {
+    "action": "historical Mac runner omitted/replaced by portable scripts",
+    "original": {
+      "source": "actionguard-experiments/core-v1/corescripts/owned.py",
+      "sha256": "7c7b3d0fefb616778d04db2bec09455fb66b207c6068b9de6e229871121c3c72"
+    }
+  },
+  "corescripts/models.py": {
+    "action": "historical Mac runner omitted/replaced by portable scripts",
+    "original": {
+      "source": "actionguard-experiments/core-v1/corescripts/models.py",
+      "sha256": "b267483fa3226e40b43df0354645d80229a1bedbe00d4a08dd878ef6e5ca73dc"
+    }
+  },
+  "corescripts/test_oracle.py": {
+    "action": "historical Mac runner omitted/replaced by portable scripts",
+    "original": {
+      "source": "actionguard-experiments/core-v1/corescripts/test_oracle.py",
+      "sha256": "3f4021300790338a51c03e8fff035b585360950360cdb7199928805c695ee03d"
+    }
+  },
+  "corescripts/validate_core.py": {
+    "action": "historical Mac runner omitted/replaced by portable scripts",
+    "original": {
+      "source": "actionguard-experiments/core-v1/corescripts/validate_core.py",
+      "sha256": "12e28808f4258611a448d653a0ade8f663398646d9389e8d0fa9041e1cbd2179"
+    }
+  },
+  "corescripts/controller_probe.py": {
+    "action": "historical Mac runner omitted/replaced by portable scripts",
+    "original": {
+      "source": "actionguard-experiments/core-v1/corescripts/controller_probe.py",
+      "sha256": "4a482427caf229e835bcb1134be1f3c42dd19784f3141b6d1e7b754d6056a08f"
+    }
+  },
+  "corescripts/oracle.py": {
+    "action": "historical Mac runner omitted/replaced by portable scripts",
+    "original": {
+      "source": "actionguard-experiments/core-v1/corescripts/oracle.py",
+      "sha256": "cb80e08e10ef43875f188963588df8d8296254b546d72fdafb9585995bf8187f"
+    }
+  },
+  "corescripts/fixtures/guard_overlay.go.txt": {
+    "action": "historical Mac runner omitted/replaced by portable scripts",
+    "original": {
+      "source": "actionguard-experiments/core-v1/corescripts/fixtures/guard_overlay.go.txt",
+      "sha256": "d935de33f593eeccfea321ff693a1957cac7d0c773b7e760b44d38138e2aeaa2"
+    }
+  },
+  "recovery/go.mod": {
+    "source": "actionguard-experiments/recovery-v1/go.mod",
+    "original_sha256": "37e3277bb08579abef1984da37d3d8adaf65fefe1371b9d424dae8a5bcc5d1b9",
+    "candidate_sha256": "bd1c3f0fad0f7a9dd668cb4020bb323b6519ab402c05f32ae25ca8abccb1392c"
+  },
+  "sdk/native-example.mjs": {
+    "source": "actionguard-experiments/api-sdk-research/sdk/native-example.mjs",
+    "original_sha256": "547ce790e16925d907d2dc47414ca4a9ca2f917b921400073de8c2b1cd347fe2",
+    "candidate_sha256": "8bd13e4a9727a05280edac58a49870298b52157f4751d2c7b701cc212bb0ed1a"
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "version": "actionguard.phase4-preregistration/v1",
+  "registered_before_comparison_results": true,
+  "stage": "Phase 4A pilot tooling; Phase 4B gated",
+  "pilot": {
+    "strategies": [
+      "A sealed direct",
+      "B native SERIALIZABLE business-only",
+      "C native READ COMMITTED business-only",
+      "D exclusive global FIFO",
+      "E complete resource/receipt FIFO",
+      "F bounded worker pool"
+    ],
+    "modes": [
+      "counter_hot",
+      "independent",
+      "ranges_adjacent",
+      "ranges_overlap",
+      "mixed",
+      "multi",
+      "zipf"
+    ],
+    "seed": 20261209,
+    "clients": 16,
+    "pool_open": 16,
+    "pool_idle": 8,
+    "calls_per_cell": 128,
+    "retry_max": 20,
+    "backoff_ms": 1,
+    "traffic": "closed_loop",
+    "warmup": false,
+    "repetitions": 1,
+    "use_for_final_hypothesis_acceptance": false,
+    "reason": "Validate workload generation, oracle, observability and local feasibility before advanced implementation."
+  },
+  "final_design": {
+    "preregistered": true,
+    "requires_separate_implemented_runner_and_review": true,
+    "seeds": [
+      20261209,
+      1,
+      417738
+    ],
+    "clients": [
+      2,
+      16,
+      64,
+      256
+    ],
+    "pools": [
+      4,
+      16
+    ],
+    "warmup_seconds": 10,
+    "measurement_seconds": 60,
+    "independent_repetitions": 10,
+    "workloads": [
+      "uniform_4096_keys",
+      "zipf_s1.2_4096_keys",
+      "single_hot_counter",
+      "adjacent_ranges_single_artist",
+      "overlap_ranges_single_artist",
+      "mixed_counter_reservation",
+      "opposite_multi_resource",
+      "bursty_4x_load"
+    ],
+    "traffic": [
+      "closed_loop",
+      "open_loop_poisson_at_0.5_0.9_1.2_native_capacity"
+    ],
+    "offered_load_calibration": "Separate baseline-only calibration, frozen before final candidate comparisons. Full scheduled-arrival-to-completion includes queueing, binding, cancellation and rejection; report all offered requests.",
+    "experiment_order": "Seeded randomized paired blocks; dedicated instances; never overlapping campaigns.",
+    "uncertainty": "10000 paired bootstrap resamples of independent run-level ratios; two-sided 95% intervals; all specified cells reported; no per-request pseudoreplication.",
+    "hypotheses": {
+      "H1": {
+        "population": "single_hot_counter and overlapping mixed-resource cells at clients64,pool16",
+        "metric": "additional admission+business attempts per offered call",
+        "acceptance": "Upper confidence bound candidate/best equivalent baseline <=0.50 in both predefined workload families",
+        "rejection": "Otherwise not supported; distinguish inconclusive uncertainty from observed regression."
+      },
+      "H2": {
+        "population": "same predefined high-contention cells",
+        "metric": "receipt-backed committed effects per wall second",
+        "acceptance": "Lower confidence bound ratio >=1.20 against best tuned equivalent baseline, not a business-only native comparator"
+      },
+      "H3": {
+        "population": "same predefined high-contention cells",
+        "metric": "scheduled-arrival-to-completion p99 including all offered outcomes",
+        "acceptance": "Upper confidence bound latency ratio <=0.80; report cancellation/backpressure proportion separately and prohibit improvement from dropping work"
+      },
+      "H4": {
+        "population": "uniform4096_keys clients2,pool16 at0.5nativecapacity",
+        "metric": "adaptive/direct p99 and completed-throughput ratios",
+        "acceptance": "Upper latency overhead confidence bound <=1.05 AND lower throughput ratio >=1/1.05 with no extra drops"
+      },
+      "H5": {
+        "population": "adjacent_ranges_single_artist clients64,pool16",
+        "metric": "indexed semantic/best resource-key baseline throughput and p99",
+        "acceptance": "Lower throughput ratio confidence bound >=1.10 AND upper p99 ratio <=0.95; Holm adjustment for any additional exploratory family claims"
+      }
+    }
+  },
+  "constraints": [
+    "No final outcome observed or inferred yet.",
+    "B/C omit admission receipts fencing and reconciliation; never use them as equivalent end-to-end comparators.",
+    "No changes to the sealed compiler/executor.",
+    "Unknown/conditional semantic dependencies remain serialized in future candidates.",
+    "No advanced implementation until real Phase 4A evidence is reviewed."
+  ]
+}

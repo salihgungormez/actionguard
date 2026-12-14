@@ -1,0 +1,7 @@
+# Runnable examples
+
+1. Credit consumption and appointment reservation: `node --experimental-strip-types sdk/native-example.mjs` with the four documented AG_CORE_* values. Native integration uses this actual executable client. The Docker helper `python3 scripts/dev.py example` supplies generated local credentials and fresh demo keys/resources; it never operates on Inkwise.
+2. Ambiguous outcome observation: `node --experimental-strip-types examples/recover.mjs` with URL/token/AG_REQUEST_KEY/AG_FINGERPRINT from the original persisted intention. It never executes. Unknown exit2 means unresolved, not aborted.
+3. Native Go host/service: `go run ./cmd/actionguard-experimental` with documented owner-provisioned catalog and restricted runtime/secret-file configuration. Public Go API guide shows binding/execution and explicit intention resumption. Demo provisioning is a separate explicit privileged command, never an HTTP endpoint.
+
+Do not reuse a demo operation to simulate a blind retry. Persist the full immutable intention and server fingerprint before real dispatch. A separate explicitly authorized owner can prepare the identical stored intention with BindIntention and Execute; stale plans/mismatching payloads fail closed. Observation never clears the original owner's quarantine. Examples are experimental and do not implement notifications, payment/provider calls, rescheduling or production migration.

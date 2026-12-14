@@ -1,0 +1,3 @@
+# Adaptive workstream checkpoint
+
+Initial architecture review was accepted for isolated implementation after corrected indexed composition acceptance. Root completed the native backend adapters, finite FIFO epochs, hysteresis, conservative lifecycle and tests after delegated work was interrupted by usage limits. Final local run components-20261212T142101218755Z passed both-Go race/vet/fuzz, tagged compilation and9TLCconfigurations. Native smoke is prepared but sandbox socket preflight returns Operation not permitted. Full native switching/fault/progress/cross-process acceptance remains OPEN; no candidate seal. See root report, final independent review and MORNING-RUNBOOK.md. No performance acceptance claim.

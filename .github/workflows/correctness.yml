@@ -1,0 +1,86 @@
+name: experimental-correctness
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  correctness:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        go: ['1.23.12', '1.27.5']
+    services:
+      postgres:
+        image: postgres:18.7
+        env:
+          POSTGRES_USER: postgres
+          POSTGRES_PASSWORD: disposable-ci-only
+          POSTGRES_DB: actionguard_test
+        ports: ['5432:5432']
+        options: >-
+          --health-cmd "pg_isready -U postgres -d actionguard_test"
+          --health-interval 2s --health-timeout 2s --health-retries 30
+    steps:
+      # Major tags are provisional; replace with independently reviewed immutable
+      # action/image digests before the first remote release workflow is enabled.
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-go@v7
+        with:
+          go-version: ${{ matrix.go }}
+          cache: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+      - run: go mod download
+      - run: npm exec --yes --package typescript@6.0.3 -- tsc --project sdk/tsconfig.json
+      - run: go test -race -count=1 ./...
+      - run: go vet -tags postgres ./...
+      - run: node --experimental-strip-types --test sdk/client.test.mjs
+      - name: Prepare dedicated PostgreSQL extension
+        env:
+          PGPASSWORD: disposable-ci-only
+        run: psql -h localhost -U postgres -d actionguard_test -v ON_ERROR_STOP=1 -c 'CREATE EXTENSION btree_gist'
+      - name: Real PostgreSQL and TLS matrix
+        env:
+          ACTIONGUARD_TEST_DSN: host=localhost port=5432 user=postgres password=disposable-ci-only dbname=actionguard_test sslmode=disable
+          ACTIONGUARD_HISTORY_DIR: ${{ runner.temp }}/actionguard-histories
+          ACTIONGUARD_NODE: node
+          AG_EXAMPLE_RUN_ID: ''
+        run: |
+          mkdir -p "$ACTIONGUARD_HISTORY_DIR"
+          go test -json -race -p 1 -count=1 -tags postgres -run '^(TestCoreCommitUncertainty|TestCorePendingQuarantine|TestCoreProcessRecovery|TestCoreCatalogFencing|TestCoreHTTPPostgres|TestCoreNativeCancellation|TestReleaseTLSPostgres)$' ./core ./transport > native.jsonl
+          python3 scripts/oracle.py "$ACTIONGUARD_HISTORY_DIR"
+      - name: Required native manifest audit
+        run: python3 scripts/check_native_log.py native.jsonl
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: native-${{ matrix.go }}
+          path: |
+            native.jsonl
+            ${{ runner.temp }}/actionguard-histories
+  formal:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Fetch exact reviewed TLC binary
+        env:
+          TLA_TOOLS_URL: ${{ vars.TLA_TOOLS_URL }}
+        run: |
+          test -n "$TLA_TOOLS_URL"
+          curl --fail --location --proto '=https' "$TLA_TOOLS_URL" -o /tmp/tla2tools.jar
+          printf '%s  %s\n' "$(cat tools/TLA-SHA256)" /tmp/tla2tools.jar | sha256sum --check
+      - run: python3 scripts/models.py /tmp/tla2tools.jar /tmp/actionguard-models
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: formal-model-results
+          path: /tmp/actionguard-models

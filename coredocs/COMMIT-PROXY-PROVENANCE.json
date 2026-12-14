@@ -1,0 +1,5 @@
+{
+  "source": "actionguard-experiments/adaptive-v1/adaptive/commit_proxy_test.go",
+  "sha256": "ee593423d53d62277c5c0768bb4ce383c777489ca81e6b0d2a044a67ee0220ab",
+  "changes": "packagecore; cut third COMMIT, since core.Compile adds one acknowledged registry transaction before admission/business. Native assertions still require A1/B1 and exact state."
+}

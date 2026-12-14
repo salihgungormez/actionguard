@@ -1,0 +1,62 @@
+services:
+  db:
+    image: ${AG_POSTGRES_IMAGE:-postgres:18.7}
+    environment:
+      POSTGRES_USER: ag_owner
+      POSTGRES_DB: actionguard_test
+      POSTGRES_PASSWORD_FILE: /run/secrets/pg_password
+    secrets: [pg_password]
+    volumes: [pg_data:/var/lib/postgresql]
+    healthcheck:
+      test: [CMD-SHELL, 'pg_isready -U ag_owner -d actionguard_test']
+      interval: 2s
+      timeout: 2s
+      retries: 30
+  provision:
+    profiles: [setup]
+    build: .
+    entrypoint: [/app/provision]
+    depends_on:
+      db: {condition: service_healthy}
+    environment:
+      AG_DEV_PROVISION: DEDICATED_LOCAL_ONLY
+      AG_DEV_OWNER_DSN_FILE: /run/secrets/owner_dsn
+      AG_DEV_RUNTIME_PASSWORD_FILE: /run/secrets/runtime_password
+    secrets: [owner_dsn, runtime_password]
+  engine:
+    build: .
+    depends_on:
+      db: {condition: service_healthy}
+    ports: ['127.0.0.1:8443:8443']
+    read_only: true
+    tmpfs: [/tmp]
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    stop_grace_period: 40s
+    environment:
+      AG_CORE_DSN_FILE: /run/secrets/runtime_dsn
+      AG_CORE_TOKEN_FILE: /run/secrets/api_token
+      AG_CORE_SCHEMA: ag_dev
+      AG_CORE_TENANT: demo
+      AG_CORE_INTENT_DIR: /var/lib/actionguard/intentions
+      AG_CORE_CREDIT_CONTRACT: /app/contracts/counter.json
+      AG_CORE_APPOINTMENT_CONTRACT: /app/contracts/appointment.json
+      AG_CORE_LISTEN: 0.0.0.0:8443
+      AG_CORE_TLS_CERT: /run/secrets/dev_cert
+      AG_CORE_TLS_KEY: /run/secrets/dev_key
+      AG_DEV_TRUSTED_DB_NETWORK: DEDICATED_LOCAL_ONLY
+      AG_CORE_ADMISSION: v2
+      AG_CORE_POLICY: direct
+    secrets: [runtime_dsn, api_token, dev_cert, dev_key]
+    volumes: [intentions:/var/lib/actionguard]
+volumes:
+  pg_data:
+  intentions:
+secrets:
+  pg_password: {file: .dev-secrets/pg-password}
+  owner_dsn: {file: .dev-secrets/owner-dsn}
+  runtime_password: {file: .dev-secrets/runtime-password}
+  runtime_dsn: {file: .dev-secrets/runtime-dsn}
+  api_token: {file: .dev-secrets/api-token}
+  dev_cert: {file: .dev-secrets/cert.pem}
+  dev_key: {file: .dev-secrets/key.pem}

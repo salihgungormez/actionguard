@@ -1,0 +1,5 @@
+{
+  "source": "actionguard-experiments/indexed-prelock-composition/indexed/commit_proxy_test.go",
+  "sha256": "b6353fafff77761dffcfa9bc570ef4220d67674fcae28974f186a8236332b6a5",
+  "transformation": "Copy helper only; package renamed to adaptive; unused postgres import removed; original helper semantics unchanged. No sealed source modified."
+}

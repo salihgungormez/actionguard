@@ -1,0 +1,7 @@
+{
+  "baseline_sha256": "5790e14d597e93e1669be85e5539d118e01949354a999c87fdc12860192c307c",
+  "status": "ACCEPTED_SEALED_SCOPED_CORRECTNESS",
+  "native_leaves": 96,
+  "sql_rowsets": 156,
+  "scope": "provenance only; relocated V1.2 is NOT this sealed source"
+}

@@ -1,0 +1,342 @@
+{
+  "version": "actionguard.phase4a-recording/v2",
+  "status": "preregistered before capacity and qualification measurements; full performance remains unauthorized",
+  "source_campaign": "20261210T225829690282Z-calibration",
+  "observed_max_offered_per_second": 22190.6,
+  "projected_30s_records": 665718,
+  "design_rate_per_second": 40000,
+  "measurement_seconds": 30,
+  "capacity_records": 1250000,
+  "design_window_records_plus_16_draining": 1200016,
+  "capacity_over_observed_projection": 1.8776719271523379,
+  "pointer_slot_bytes_arm64": 10000000,
+  "retained_history_accounting_budget_bytes": 3221225472,
+  "minimum_record_charge_bytes": 2048,
+  "maximum_supported_record_charge_bytes": 65536,
+  "maximum_reserved_pending_records": 544,
+  "accounting_overshoot_bound_bytes": 35651584,
+  "accounting_caveat": "Conservative retained-history estimate, not a total Go heap or OS RSS bound. It excludes executor, driver, final-state oracle and runtime overhead; actual peak RSS must be measured. Record-shape violations fail qualification.",
+  "overflow": "Stop new offers, drain and retain every already offered operation, emit complete history and explicit incomplete status, and FAIL the test/campaign. Never silently truncate or drop rows.",
+  "serialization": "V2 streams JSON after measurement and retains partial files on write failure. No whole-history MarshalIndent buffer. Oracle pointer access avoids an additional whole-history struct copy.",
+  "independent_validation": {
+    "records_per_toolchain": 1250000,
+    "toolchains": [
+      "go123",
+      "current"
+    ],
+    "rss_limit_bytes": 1610612736,
+    "checks": [
+      "full capacity sequential identity decode",
+      "no missing/duplicate/reordered records",
+      "monotonic measured offsets retained",
+      "atomic conservative budget checks",
+      "budget and slot overflow negative controls",
+      "write-failure partial preservation",
+      "no overwrite",
+      "race tests",
+      "fuzz stream roundtrip"
+    ]
+  },
+  "methodology": "Do not repeat the unchanged five-second campaign. Freeze a targeted 30-second qualification matrix covering every low-sample or unstable cell, plus all on/off control partners. Ten repetitions for the nine unstable cells and all observer controls; five for other low-sample cells. Warmup five seconds, fresh fixtures, original seeds/order seed, retry/isolation/workload definitions unchanged. Analyze new data independently; never pool it with five-second runs.",
+  "thresholds_unchanged": {
+    "cv_max": 0.2,
+    "median_ci_relative_width_max": 0.3,
+    "minimum_p99_samples_per_run": 1000,
+    "observer_ratio_interval": [
+      0.95,
+      1.05
+    ]
+  },
+  "remaining_gate": "Independent capacity validation plus real PostgreSQL targeted qualification must pass and be reviewed before authorizing full performance. H1-H5 remain UNTESTED. No Phase4B or admission-protocol implementation authorized.",
+  "qualification": {
+    "warmup_seconds": 5,
+    "measurement_seconds": 30,
+    "order_seed": 441002,
+    "seeds": [
+      20261209,
+      1,
+      417738,
+      20261210,
+      271828
+    ],
+    "matrix": [
+      {
+        "tool": "current",
+        "mode": "counter_hot",
+        "strategy": "A",
+        "instrumentation": "aggregate",
+        "repetitions": 5,
+        "reason": "insufficient_p99_samples"
+      },
+      {
+        "tool": "current",
+        "mode": "counter_hot",
+        "strategy": "D",
+        "instrumentation": "aggregate",
+        "repetitions": 5,
+        "reason": "insufficient_p99_samples"
+      },
+      {
+        "tool": "current",
+        "mode": "counter_hot",
+        "strategy": "E",
+        "instrumentation": "aggregate",
+        "repetitions": 10,
+        "reason": "unstable"
+      },
+      {
+        "tool": "current",
+        "mode": "counter_hot",
+        "strategy": "F",
+        "instrumentation": "aggregate",
+        "repetitions": 10,
+        "reason": "unstable"
+      },
+      {
+        "tool": "current",
+        "mode": "independent",
+        "strategy": "A",
+        "instrumentation": "aggregate",
+        "repetitions": 10,
+        "reason": "observer_control"
+      },
+      {
+        "tool": "current",
+        "mode": "independent",
+        "strategy": "A",
+        "instrumentation": "off",
+        "repetitions": 10,
+        "reason": "observer_control"
+      },
+      {
+        "tool": "current",
+        "mode": "independent",
+        "strategy": "B",
+        "instrumentation": "aggregate",
+        "repetitions": 10,
+        "reason": "unstable"
+      },
+      {
+        "tool": "current",
+        "mode": "independent",
+        "strategy": "C",
+        "instrumentation": "aggregate",
+        "repetitions": 10,
+        "reason": "unstable"
+      },
+      {
+        "tool": "current",
+        "mode": "independent",
+        "strategy": "D",
+        "instrumentation": "aggregate",
+        "repetitions": 5,
+        "reason": "insufficient_p99_samples"
+      },
+      {
+        "tool": "current",
+        "mode": "independent",
+        "strategy": "E",
+        "instrumentation": "aggregate",
+        "repetitions": 5,
+        "reason": "insufficient_p99_samples"
+      },
+      {
+        "tool": "current",
+        "mode": "independent",
+        "strategy": "F",
+        "instrumentation": "aggregate",
+        "repetitions": 5,
+        "reason": "insufficient_p99_samples"
+      },
+      {
+        "tool": "current",
+        "mode": "ranges_adjacent",
+        "strategy": "A",
+        "instrumentation": "aggregate",
+        "repetitions": 5,
+        "reason": "insufficient_p99_samples"
+      },
+      {
+        "tool": "current",
+        "mode": "ranges_adjacent",
+        "strategy": "C",
+        "instrumentation": "aggregate",
+        "repetitions": 10,
+        "reason": "unstable"
+      },
+      {
+        "tool": "current",
+        "mode": "ranges_adjacent",
+        "strategy": "C",
+        "instrumentation": "off",
+        "repetitions": 10,
+        "reason": "observer_control"
+      },
+      {
+        "tool": "current",
+        "mode": "ranges_adjacent",
+        "strategy": "D",
+        "instrumentation": "aggregate",
+        "repetitions": 5,
+        "reason": "insufficient_p99_samples"
+      },
+      {
+        "tool": "current",
+        "mode": "ranges_adjacent",
+        "strategy": "E",
+        "instrumentation": "aggregate",
+        "repetitions": 5,
+        "reason": "insufficient_p99_samples"
+      },
+      {
+        "tool": "current",
+        "mode": "ranges_adjacent",
+        "strategy": "F",
+        "instrumentation": "aggregate",
+        "repetitions": 5,
+        "reason": "insufficient_p99_samples"
+      },
+      {
+        "tool": "go123",
+        "mode": "counter_hot",
+        "strategy": "A",
+        "instrumentation": "aggregate",
+        "repetitions": 5,
+        "reason": "insufficient_p99_samples"
+      },
+      {
+        "tool": "go123",
+        "mode": "counter_hot",
+        "strategy": "D",
+        "instrumentation": "aggregate",
+        "repetitions": 10,
+        "reason": "unstable"
+      },
+      {
+        "tool": "go123",
+        "mode": "counter_hot",
+        "strategy": "E",
+        "instrumentation": "aggregate",
+        "repetitions": 10,
+        "reason": "unstable"
+      },
+      {
+        "tool": "go123",
+        "mode": "counter_hot",
+        "strategy": "F",
+        "instrumentation": "aggregate",
+        "repetitions": 5,
+        "reason": "insufficient_p99_samples"
+      },
+      {
+        "tool": "go123",
+        "mode": "independent",
+        "strategy": "A",
+        "instrumentation": "aggregate",
+        "repetitions": 10,
+        "reason": "observer_control"
+      },
+      {
+        "tool": "go123",
+        "mode": "independent",
+        "strategy": "A",
+        "instrumentation": "off",
+        "repetitions": 10,
+        "reason": "observer_control"
+      },
+      {
+        "tool": "go123",
+        "mode": "independent",
+        "strategy": "C",
+        "instrumentation": "aggregate",
+        "repetitions": 10,
+        "reason": "unstable"
+      },
+      {
+        "tool": "go123",
+        "mode": "independent",
+        "strategy": "D",
+        "instrumentation": "aggregate",
+        "repetitions": 5,
+        "reason": "insufficient_p99_samples"
+      },
+      {
+        "tool": "go123",
+        "mode": "independent",
+        "strategy": "E",
+        "instrumentation": "aggregate",
+        "repetitions": 5,
+        "reason": "insufficient_p99_samples"
+      },
+      {
+        "tool": "go123",
+        "mode": "independent",
+        "strategy": "F",
+        "instrumentation": "aggregate",
+        "repetitions": 5,
+        "reason": "insufficient_p99_samples"
+      },
+      {
+        "tool": "go123",
+        "mode": "ranges_adjacent",
+        "strategy": "A",
+        "instrumentation": "aggregate",
+        "repetitions": 5,
+        "reason": "insufficient_p99_samples"
+      },
+      {
+        "tool": "go123",
+        "mode": "ranges_adjacent",
+        "strategy": "C",
+        "instrumentation": "aggregate",
+        "repetitions": 10,
+        "reason": "unstable"
+      },
+      {
+        "tool": "go123",
+        "mode": "ranges_adjacent",
+        "strategy": "C",
+        "instrumentation": "off",
+        "repetitions": 10,
+        "reason": "observer_control"
+      },
+      {
+        "tool": "go123",
+        "mode": "ranges_adjacent",
+        "strategy": "D",
+        "instrumentation": "aggregate",
+        "repetitions": 5,
+        "reason": "insufficient_p99_samples"
+      },
+      {
+        "tool": "go123",
+        "mode": "ranges_adjacent",
+        "strategy": "E",
+        "instrumentation": "aggregate",
+        "repetitions": 5,
+        "reason": "insufficient_p99_samples"
+      },
+      {
+        "tool": "go123",
+        "mode": "ranges_adjacent",
+        "strategy": "F",
+        "instrumentation": "aggregate",
+        "repetitions": 5,
+        "reason": "insufficient_p99_samples"
+      }
+    ],
+    "cells": 33,
+    "measured_executions": 240,
+    "reason": "33/40 exploratory cells need longer samples or layout-matched control partners. Seven already stable, sufficient native cells are not needlessly repeated. Ten units for previously unstable cells and all control pairs; minimum five for other low-sample cells. No pooling with earlier campaigns.",
+    "integrated_rss_gate": "V2 writes a post-finalization sidecar; entire test-process peak RSS including warmup, final-state oracle and output must be <=1.5GiB. This detects threshold violations after the fact; it is not a kernel-enforced RSS cap or proof that OOM cannot occur."
+  },
+  "hash_checkpoint_amendment": "Only v2 qualification/performance checkpoints cache hashes of immutable published artifacts. Every artifact is fully rehashed at campaign finalization; changed/missing artifacts FAIL. This removes repeated O(total accumulated evidence) hashing after every cell, retaining final integrity checks. No claim that it caused prior variance.",
+  "integration_smoke": {
+    "profile": "qualification-smoke",
+    "cells": 6,
+    "phase_histories": 12,
+    "seconds_per_phase": 1,
+    "repetitions": 1,
+    "purpose": "Verify v2 execution/oracle/streaming/finalization integration under both toolchains before the long targeted qualification; no statistical acceptance or performance claim."
+  }
+}

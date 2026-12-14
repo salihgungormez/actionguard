@@ -1,0 +1,7 @@
+{
+  "source_files": {
+    "actionguard-experiments/adaptive-v1/internal/strictjson/keys.go": "d7d822f97af238d215f437c109b7689cdf490dc1bf266545b51f0d2a1b1f436a",
+    "actionguard-experiments/adaptive-v1/internal/strictjson/strictjson.go": "7a186d90e40ab5fed199e5e7f7e79e1455c478e77f8ab9ab1cac89fac363fb9d"
+  },
+  "transformation": "package renamed only"
+}

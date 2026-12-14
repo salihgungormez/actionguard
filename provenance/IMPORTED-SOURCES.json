@@ -1,0 +1,954 @@
+{
+  "go.mod": {
+    "source": "actionguard-experiments/core-v1/go.mod",
+    "sha256": "3285c4320f46772da56fbe2bc93a41e28a8fcfd1e2cb3b35d44ccc50ad18aaf5"
+  },
+  "go.sum": {
+    "source": "actionguard-experiments/core-v1/go.sum",
+    "sha256": "c53dd01640f9a6190b5f09402f13d0ec5f199b2a6a3f673bb885ed308593e955"
+  },
+  "cmd/actionguard-experimental/main.go": {
+    "source": "actionguard-experiments/core-v1/cmd/actionguard-experimental/main.go",
+    "sha256": "e04edb279cf43de14f6000e3eeb4d51ad834dae1f4a0e8bf98f23f4f2de3bbc2"
+  },
+  "transport/native_test.go": {
+    "source": "actionguard-experiments/core-v1/transport/native_test.go",
+    "sha256": "1f67f19af25e62022b3b463e0c0e5d18f3ce4d1e8bf03ae9f863a48b220a10ea"
+  },
+  "transport/http_test.go": {
+    "source": "actionguard-experiments/core-v1/transport/http_test.go",
+    "sha256": "c01e0e2d6be0e30d98056cdd721b42f6303184b13926f10ac434c79cb7d6fb2a"
+  },
+  "transport/http.go": {
+    "source": "actionguard-experiments/core-v1/transport/http.go",
+    "sha256": "6f5e3adddc0dd4275db0cb98ba3935f8050836ab66cabd2f3e99f9acc3ff5c8d"
+  },
+  "core/native_test.go": {
+    "source": "actionguard-experiments/core-v1/core/native_test.go",
+    "sha256": "3c9415b3e3737e50a70b829edb7076e9fc80056987e968e614fa25c6025cea79"
+  },
+  "core/pending_uncertainty_test.go": {
+    "source": "actionguard-experiments/core-v1/core/pending_uncertainty_test.go",
+    "sha256": "9982a3448cac9cda1babf2b95aa67a66cc100d99f607e2ed2bd395ca9e85d68f"
+  },
+  "core/owned_restart_test.go": {
+    "source": "actionguard-experiments/core-v1/core/owned_restart_test.go",
+    "sha256": "ffa79f5b320b2ed950d0501ba164f4a4819bb8f044fe1ccfc0126792ff229163"
+  },
+  "core/cancel_native_test.go": {
+    "source": "actionguard-experiments/core-v1/core/cancel_native_test.go",
+    "sha256": "0bf28dbf713c8219d624a637c3989bc047d6ba70bd5b17ed24523d78903957ed"
+  },
+  "core/engine_test.go": {
+    "source": "actionguard-experiments/core-v1/core/engine_test.go",
+    "sha256": "d20f6afd77efdaddb7855e3fd1d9b57b390ab489dc149c7dcb57316d63b35acb"
+  },
+  "core/normalize.go": {
+    "source": "actionguard-experiments/core-v1/core/normalize.go",
+    "sha256": "42415622846071ec847e90bf5cbb1bb05f361fb498bf08d08c607d6c404f562e"
+  },
+  "core/normalize_test.go": {
+    "source": "actionguard-experiments/core-v1/core/normalize_test.go",
+    "sha256": "592e0e5a53b2584fd41809e468fa3093e9d04a635b859e6cfe481d23a0bb2d3a"
+  },
+  "core/engine.go": {
+    "source": "actionguard-experiments/core-v1/core/engine.go",
+    "sha256": "beb2fa07024acf61f8c537298b28d36037a45105ba649c2fe5908ef5031b4c10"
+  },
+  "core/process_recovery_test.go": {
+    "source": "actionguard-experiments/core-v1/core/process_recovery_test.go",
+    "sha256": "ebfb003472ce0b5cac751e15e438b62ea4bd10a5768d898e9ff0e2ce04b9dadb"
+  },
+  "core/commit_proxy_test.go": {
+    "source": "actionguard-experiments/core-v1/core/commit_proxy_test.go",
+    "sha256": "84c64d2bb839f1031dcee079c9287a911d99fc4c4f09a980a5532c8f7ac67763"
+  },
+  "internal/wirejson/keys.go": {
+    "source": "actionguard-experiments/core-v1/internal/wirejson/keys.go",
+    "sha256": "28e6a72dccc1f085ba785f93d81707a17e2beac72e5b718d99e5af82045b35fc"
+  },
+  "internal/wirejson/strictjson.go": {
+    "source": "actionguard-experiments/core-v1/internal/wirejson/strictjson.go",
+    "sha256": "99d63b03411e716a92df442463e0d5902b5cdcbd7f192351cdd4c2429d464cd5"
+  },
+  "internal/testdb/fixture.go": {
+    "source": "actionguard-experiments/core-v1/internal/testdb/fixture.go",
+    "sha256": "452275dc3c0df7b3ba021e9e4259b0d1371d6a96db3248e6d01f06100bb80a4a"
+  },
+  "corescripts/test_validation.py": {
+    "source": "actionguard-experiments/core-v1/corescripts/test_validation.py",
+    "sha256": "417375b6e68cbb90127c002fda781414a5c07b0091ee584d1d533da6f3bf3ff3"
+  },
+  "corescripts/owned.py": {
+    "source": "actionguard-experiments/core-v1/corescripts/owned.py",
+    "sha256": "7c7b3d0fefb616778d04db2bec09455fb66b207c6068b9de6e229871121c3c72"
+  },
+  "corescripts/models.py": {
+    "source": "actionguard-experiments/core-v1/corescripts/models.py",
+    "sha256": "b267483fa3226e40b43df0354645d80229a1bedbe00d4a08dd878ef6e5ca73dc"
+  },
+  "corescripts/test_oracle.py": {
+    "source": "actionguard-experiments/core-v1/corescripts/test_oracle.py",
+    "sha256": "3f4021300790338a51c03e8fff035b585360950360cdb7199928805c695ee03d"
+  },
+  "corescripts/validate_core.py": {
+    "source": "actionguard-experiments/core-v1/corescripts/validate_core.py",
+    "sha256": "12e28808f4258611a448d653a0ade8f663398646d9389e8d0fa9041e1cbd2179"
+  },
+  "corescripts/controller_probe.py": {
+    "source": "actionguard-experiments/core-v1/corescripts/controller_probe.py",
+    "sha256": "4a482427caf229e835bcb1134be1f3c42dd19784f3141b6d1e7b754d6056a08f"
+  },
+  "corescripts/oracle.py": {
+    "source": "actionguard-experiments/core-v1/corescripts/oracle.py",
+    "sha256": "cb80e08e10ef43875f188963588df8d8296254b546d72fdafb9585995bf8187f"
+  },
+  "corescripts/fixtures/guard_overlay.go.txt": {
+    "source": "actionguard-experiments/core-v1/corescripts/fixtures/guard_overlay.go.txt",
+    "sha256": "d935de33f593eeccfea321ff693a1957cac7d0c773b7e760b44d38138e2aeaa2"
+  },
+  "intent/store_test.go": {
+    "source": "actionguard-experiments/core-v1/intent/store_test.go",
+    "sha256": "696bd78bc0ba633aa9e81ee9fe9745e4107193a23c11bfe664ceccd37fead41b"
+  },
+  "intent/store.go": {
+    "source": "actionguard-experiments/core-v1/intent/store.go",
+    "sha256": "3448c2de0bf6bbf75a4b8d69c4cd2eb949bb110a122c2fa2770d4bc3e16448d0"
+  },
+  "coredocs/COMMIT-PROXY-PROVENANCE.json": {
+    "source": "actionguard-experiments/core-v1/coredocs/COMMIT-PROXY-PROVENANCE.json",
+    "sha256": "f395da5e3de9620af4da939af0e089b1c5e7300fc34ae431069aa146eef4da27"
+  },
+  "coredocs/ADR-CORE-0002.md": {
+    "source": "actionguard-experiments/core-v1/coredocs/ADR-CORE-0002.md",
+    "sha256": "39bab038daf1553b50a4235bfd4c94e93b40eb9ad43afb26500b7e21275d93e1"
+  },
+  "coredocs/STRICTJSON-PROVENANCE.json": {
+    "source": "actionguard-experiments/core-v1/coredocs/STRICTJSON-PROVENANCE.json",
+    "sha256": "97575b5bf0e0a86a597c23764d3ffafac526ce6cb97fe5c59f3fd643431e1f25"
+  },
+  "coredocs/COMPATIBILITY.json": {
+    "source": "actionguard-experiments/core-v1/coredocs/COMPATIBILITY.json",
+    "sha256": "37a084b9c2ead6ae353453f8fd3fb7f95ace5de8a1b276461e525ba89870e7fc"
+  },
+  "coredocs/ACCEPTANCE-MANIFEST.md": {
+    "source": "actionguard-experiments/core-v1/coredocs/ACCEPTANCE-MANIFEST.md",
+    "sha256": "85ef677c3c0d12baa2cea39ce6f16bd031b2434d97d1cf261c043ec6e3bb4541"
+  },
+  "coredocs/SECURITY-RELIABILITY-REVIEW.md": {
+    "source": "actionguard-experiments/core-v1/coredocs/SECURITY-RELIABILITY-REVIEW.md",
+    "sha256": "06bd4dc19d48e1c1df1edd89d846c6c68607c5e9fa3ef35bb3ab289c6ff3dd0d"
+  },
+  "coredocs/FORMAL-CORRESPONDENCE.md": {
+    "source": "actionguard-experiments/core-v1/coredocs/FORMAL-CORRESPONDENCE.md",
+    "sha256": "a2a56589289e0d6444519abdb7a2ae69b865bb83b40dea8520fefc0df90c1209"
+  },
+  "coredocs/ADR-CORE-0001.md": {
+    "source": "actionguard-experiments/core-v1/coredocs/ADR-CORE-0001.md",
+    "sha256": "f9def565640a9c291bd670b4c8d4fcc41c6a3b7d9852ac987296c68862ecc203"
+  },
+  "coreformal/guard-fixed.cfg": {
+    "source": "actionguard-experiments/core-v1/coreformal/guard-fixed.cfg",
+    "sha256": "4ff0e54df8c3bb6d9121afd33f24526e00fbf656a2b493b3eb856b7a29d52be9"
+  },
+  "coreformal/broken-stale.cfg": {
+    "source": "actionguard-experiments/core-v1/coreformal/broken-stale.cfg",
+    "sha256": "b06f6ea6f6700e90ae9100963a3a7d7d2cafc5ea98d894244bb5dc3b1fe0e23d"
+  },
+  "coreformal/guard-adaptive.cfg": {
+    "source": "actionguard-experiments/core-v1/coreformal/guard-adaptive.cfg",
+    "sha256": "e1c0f106c6a228ab53c239a4189bd32d66962484754dab462a4324831ef36190"
+  },
+  "coreformal/same.cfg": {
+    "source": "actionguard-experiments/core-v1/coreformal/same.cfg",
+    "sha256": "81f6c76884c91524fb2a27915de0bda6e5f89e1bbe536e855eecb279e1c52674"
+  },
+  "coreformal/different.cfg": {
+    "source": "actionguard-experiments/core-v1/coreformal/different.cfg",
+    "sha256": "4c6e22a7d7984ac17d473285cb8a010e1bc01b541338569c361dedfd40560e13"
+  },
+  "coreformal/broken-release.cfg": {
+    "source": "actionguard-experiments/core-v1/coreformal/broken-release.cfg",
+    "sha256": "086562058e214b632533a584c1a9da31fa93a2307325cfd22e8db0bd600a64c2"
+  },
+  "coreformal/broken-payload.cfg": {
+    "source": "actionguard-experiments/core-v1/coreformal/broken-payload.cfg",
+    "sha256": "6083898994365bdcec0a7a4abd0d4dfcfda012fab8817ab3d77522756477edc8"
+  },
+  "coreformal/broken-overlap.cfg": {
+    "source": "actionguard-experiments/core-v1/coreformal/broken-overlap.cfg",
+    "sha256": "01bee333f536834325817fe28385dac67cb1c9ce8a53abb14aab3af46d53e3c1"
+  },
+  "coreformal/Guard.tla": {
+    "source": "actionguard-experiments/core-v1/coreformal/Guard.tla",
+    "sha256": "f358b5a3f36e376545f77b6ef42aa632843c3ff4499ef49afba24dd6a28af7b3"
+  },
+  "coreformal/broken-absent.cfg": {
+    "source": "actionguard-experiments/core-v1/coreformal/broken-absent.cfg",
+    "sha256": "012ad181e99929e14c0e798e4ca00ee985179efc79cb3379e659fbcb09604ca5"
+  },
+  "coreformal/broken-auto.cfg": {
+    "source": "actionguard-experiments/core-v1/coreformal/broken-auto.cfg",
+    "sha256": "3ce50478b2084fe8e6e267f941baad9fa9ed6aedff793def7bd29aaa6bd56538"
+  },
+  "coreformal/broken-guard-dispatch.cfg": {
+    "source": "actionguard-experiments/core-v1/coreformal/broken-guard-dispatch.cfg",
+    "sha256": "86888b67d45e46840ca72164fcc2b0fd41773783b1706c4d08c5a8d4d6f3e653"
+  },
+  "coreformal/broken-file.cfg": {
+    "source": "actionguard-experiments/core-v1/coreformal/broken-file.cfg",
+    "sha256": "73724ffe1f4bdb74b46ba986e379c8dfc0dc51b838ea3b0d92a262fa2e67d32a"
+  },
+  "coreformal/Recovery.tla": {
+    "source": "actionguard-experiments/core-v1/coreformal/Recovery.tla",
+    "sha256": "2e1f18b362151d4a1c6fb51c3feb679643ff84e13551aa51f91af2c5295b3857"
+  },
+  "coreformal/broken-guard-release.cfg": {
+    "source": "actionguard-experiments/core-v1/coreformal/broken-guard-release.cfg",
+    "sha256": "250cdb39d7c8c466a08a4406ca08c2660c8eac59e5a12b128232836028aedde8"
+  },
+  "references/native/go.mod": {
+    "source": "actionguard-experiments/adaptive-v1/go.mod",
+    "sha256": "e725439cc5f25449664010c5dc55b0547c2cde082995ac6e9d1e8c4a5e156a95"
+  },
+  "references/native/PROGRESS.md": {
+    "source": "actionguard-experiments/adaptive-v1/PROGRESS.md",
+    "sha256": "fd53606a025529a968a56e57e778dd254150ae0c05a24f7ff06d135640c42349"
+  },
+  "references/native/go.sum": {
+    "source": "actionguard-experiments/adaptive-v1/go.sum",
+    "sha256": "c53dd01640f9a6190b5f09402f13d0ec5f199b2a6a3f673bb885ed308593e955"
+  },
+  "references/native/ADAPTIVE-BASE.json": {
+    "source": "actionguard-experiments/adaptive-v1/ADAPTIVE-BASE.json",
+    "sha256": "72eabbd6cad84bc5aa221485eaad2c58969c0baf437a352b9297d5b942180877"
+  },
+  "references/native/adaptivedocs/COMMIT-PROXY-PROVENANCE.json": {
+    "source": "actionguard-experiments/adaptive-v1/adaptivedocs/COMMIT-PROXY-PROVENANCE.json",
+    "sha256": "18091467e8799cdb9506fd2d9d091874ad99cc0ccda3498f89a9a6bef6f811e5"
+  },
+  "references/native/adaptivedocs/ARCHITECTURE.md": {
+    "source": "actionguard-experiments/adaptive-v1/adaptivedocs/ARCHITECTURE.md",
+    "sha256": "98f95759db85509cb45c1e59de1f62325a516cd068ff014b5c4bc8a1fa901cb1"
+  },
+  "references/native/adaptivedocs/FINAL-ACCEPTANCE.md": {
+    "source": "actionguard-experiments/adaptive-v1/adaptivedocs/FINAL-ACCEPTANCE.md",
+    "sha256": "a107c65e725d2a5486a570d081109454a436a4ca5ab96e4a7bebbfc20c33a961"
+  },
+  "references/native/adaptivedocs/NATIVE-UNCERTAINTY.md": {
+    "source": "actionguard-experiments/adaptive-v1/adaptivedocs/NATIVE-UNCERTAINTY.md",
+    "sha256": "549b996bc2e7c3975bdca46654a83d8c01e82d65b0572ea85b8f90abb9442313"
+  },
+  "references/native/adaptivedocs/NATIVE-EXPANSION.md": {
+    "source": "actionguard-experiments/adaptive-v1/adaptivedocs/NATIVE-EXPANSION.md",
+    "sha256": "4489847a169e4e490ff0491a758587165dd773c10119c8fd776dca60e95f6f1f"
+  },
+  "references/native/adaptiveformal/broken-cancel.cfg": {
+    "source": "actionguard-experiments/adaptive-v1/adaptiveformal/broken-cancel.cfg",
+    "sha256": "751184bf9269e6f9abcf82e16a7dcb932eae033d238efc6b983e56191d9b1937"
+  },
+  "references/native/adaptiveformal/fair.cfg": {
+    "source": "actionguard-experiments/adaptive-v1/adaptiveformal/fair.cfg",
+    "sha256": "4ffe70bdc8eb32a2cb90d6d84930f1174b1e54a3fa022a2aa57350a80ae0fcb9"
+  },
+  "references/native/adaptiveformal/broken-capacity.cfg": {
+    "source": "actionguard-experiments/adaptive-v1/adaptiveformal/broken-capacity.cfg",
+    "sha256": "03c752a93214e90c56ec7823fafa728b4241c37152e4d906d914b7b952abfb7c"
+  },
+  "references/native/adaptiveformal/broken-starvation.cfg": {
+    "source": "actionguard-experiments/adaptive-v1/adaptiveformal/broken-starvation.cfg",
+    "sha256": "fe6ea532b06855de5c7dc6ea9034e8beddbb6d257f0cfa3bf37a019e04630c35"
+  },
+  "references/native/adaptiveformal/broken-oscillation.cfg": {
+    "source": "actionguard-experiments/adaptive-v1/adaptiveformal/broken-oscillation.cfg",
+    "sha256": "eb992e3aedf499ef55072779fb64c0bd04e62c2ecbc2e77b35911a89f5c843a3"
+  },
+  "references/native/adaptiveformal/broken-release.cfg": {
+    "source": "actionguard-experiments/adaptive-v1/adaptiveformal/broken-release.cfg",
+    "sha256": "e2d6619c22185716ea7da45a6ba56e581515d4f222d7ffeafb7bea86d404931a"
+  },
+  "references/native/adaptiveformal/epoch.cfg": {
+    "source": "actionguard-experiments/adaptive-v1/adaptiveformal/epoch.cfg",
+    "sha256": "979820f66c7c2415634ec80116d2091b2aa0dcee3e3fcd726654c2c565e357e8"
+  },
+  "references/native/adaptiveformal/broken-overlap.cfg": {
+    "source": "actionguard-experiments/adaptive-v1/adaptiveformal/broken-overlap.cfg",
+    "sha256": "a6efe25cb5cc927cf0b93a19e468d3594e8cdc1c5d06069198910c71d0144fe7"
+  },
+  "references/native/adaptiveformal/Epoch.tla": {
+    "source": "actionguard-experiments/adaptive-v1/adaptiveformal/Epoch.tla",
+    "sha256": "0399a42eddffc72b77c4fb269ef4e64d0dce94b82e404d4ee19ed8f3e4d112ea"
+  },
+  "references/native/adaptiveformal/broken-unknown.cfg": {
+    "source": "actionguard-experiments/adaptive-v1/adaptiveformal/broken-unknown.cfg",
+    "sha256": "bb95949dc7a7aa82ec8c1c248d4c14a1aef590682a259c37f5134e5fec59fc04"
+  },
+  "references/native/adaptiveformal/Fairness.tla": {
+    "source": "actionguard-experiments/adaptive-v1/adaptiveformal/Fairness.tla",
+    "sha256": "7994fd5713e929ecc974f1747426880f32f1e1281fbb4ccf4d478ed9b18df26f"
+  },
+  "references/native/cmd/actionguard/main.go": {
+    "source": "actionguard-experiments/adaptive-v1/cmd/actionguard/main.go",
+    "sha256": "eb7d6c79504e12083437f8e68558645df8ff9551fcbaa388e3eff9f2aa8fbd26"
+  },
+  "references/native/cmd/actionguard/main_test.go": {
+    "source": "actionguard-experiments/adaptive-v1/cmd/actionguard/main_test.go",
+    "sha256": "3fa97e1ac1bd4197afa93959a76b6e7b7cee28866ee50e88cf25c74368f8f29b"
+  },
+  "references/native/cmd/reference-example/main.go": {
+    "source": "actionguard-experiments/adaptive-v1/cmd/reference-example/main.go",
+    "sha256": "b64e9373d4ac16b35b333a12caf14714b4697d17d5f5cda40368255727d458c1"
+  },
+  "references/native/cmd/conflict-example/main.go": {
+    "source": "actionguard-experiments/adaptive-v1/cmd/conflict-example/main.go",
+    "sha256": "120c542b36f72e162cd5bdc9804dcf11493e61ca52c08efb8b7742ae036e6b92"
+  },
+  "references/native/contract/contract.go": {
+    "source": "actionguard-experiments/adaptive-v1/contract/contract.go",
+    "sha256": "d4df4cccf4675418c658f69420e9f35e6e9b8004bfe716b02f1903f46ae45eb1"
+  },
+  "references/native/ir/ir.go": {
+    "source": "actionguard-experiments/adaptive-v1/ir/ir.go",
+    "sha256": "b39d23ef91774e97f1431e7a984fed3a011f3dff7cd981fe38cfadd0d93e4ed8"
+  },
+  "references/native/diagnostic/diagnostic.go": {
+    "source": "actionguard-experiments/adaptive-v1/diagnostic/diagnostic.go",
+    "sha256": "ce9ad8d97382c5091bfaf5295bcd287353d75b053dc1b9401700ac9ad33cd247"
+  },
+  "references/native/adaptivescripts/models.py": {
+    "source": "actionguard-experiments/adaptive-v1/adaptivescripts/models.py",
+    "sha256": "347d4576851652d454adbc14f32bbeb5fc215a946f122ead6e36bdd6967e827b"
+  },
+  "references/native/catalog/catalog.go": {
+    "source": "actionguard-experiments/adaptive-v1/catalog/catalog.go",
+    "sha256": "2a461934812cc4fd901c93dc529629b17a3ce310b3f1eaedc884e7a64a962696"
+  },
+  "references/native/catalog/catalog_test.go": {
+    "source": "actionguard-experiments/adaptive-v1/catalog/catalog_test.go",
+    "sha256": "71b85c6fa80b0f4d6e8c35989b3d16f86f77692219968760683b18965ba8520a"
+  },
+  "references/native/admission/gate_test.go": {
+    "source": "actionguard-experiments/adaptive-v1/admission/gate_test.go",
+    "sha256": "fd245d35b7c851916f6dabac9712f1aea3e769c5182fab6c93aa92d602b4d0b7"
+  },
+  "references/native/admission/gate.go": {
+    "source": "actionguard-experiments/adaptive-v1/admission/gate.go",
+    "sha256": "ce6060e45c1c9aab651cc8edf68393c230e89f237ce413aff85f0ec7c10ebebe"
+  },
+  "references/native/internal/calibration/observe_test.go": {
+    "source": "actionguard-experiments/adaptive-v1/internal/calibration/observe_test.go",
+    "sha256": "c96c0822cf827442c89d565859b53e712487b6d3cefe1919c38c2dd55515104f"
+  },
+  "references/native/internal/calibration/observe.go": {
+    "source": "actionguard-experiments/adaptive-v1/internal/calibration/observe.go",
+    "sha256": "8cbb152d56dee65d16c575de9d631ecbc1e2761d81d91c6b5315d968341d4b89"
+  },
+  "references/native/internal/strictjson/keys.go": {
+    "source": "actionguard-experiments/adaptive-v1/internal/strictjson/keys.go",
+    "sha256": "d7d822f97af238d215f437c109b7689cdf490dc1bf266545b51f0d2a1b1f436a"
+  },
+  "references/native/internal/strictjson/strictjson.go": {
+    "source": "actionguard-experiments/adaptive-v1/internal/strictjson/strictjson.go",
+    "sha256": "7a186d90e40ab5fed199e5e7f7e79e1455c478e77f8ab9ab1cac89fac363fb9d"
+  },
+  "references/native/internal/strictjson/strictjson_test.go": {
+    "source": "actionguard-experiments/adaptive-v1/internal/strictjson/strictjson_test.go",
+    "sha256": "651bd5728d6daad58aef47a5951b9d91e44813f2576ed4ec4e81561dd47ec2d1"
+  },
+  "references/native/internal/benchrecord/record_test.go": {
+    "source": "actionguard-experiments/adaptive-v1/internal/benchrecord/record_test.go",
+    "sha256": "eda5436c160b9edf760bfd70c5c4bb2915293f29f8842fd98083624be5d46f70"
+  },
+  "references/native/internal/benchrecord/record.go": {
+    "source": "actionguard-experiments/adaptive-v1/internal/benchrecord/record.go",
+    "sha256": "340740a0e426956be094be1211dd9f48cbb0ea00457beb32494259cb47eb4936"
+  },
+  "references/native/scheduler/process_test.go": {
+    "source": "actionguard-experiments/adaptive-v1/scheduler/process_test.go",
+    "sha256": "55ad08813e4a66341271c5845f3b70842c80c8a2b247622c99ffba710348b4df"
+  },
+  "references/native/scheduler/scheduler_test.go": {
+    "source": "actionguard-experiments/adaptive-v1/scheduler/scheduler_test.go",
+    "sha256": "80b1c6213e00363aaf86fefd13920c85a0bed35b71a21aafb30acdefb085ae3d"
+  },
+  "references/native/scheduler/index_review_adapter.go": {
+    "source": "actionguard-experiments/adaptive-v1/scheduler/index_review_adapter.go",
+    "sha256": "6d26c643e6fc7c3981636180bfe8eeaff4c2513a800894f5d4c02a8c6aca3043"
+  },
+  "references/native/scheduler/postgres_test.go": {
+    "source": "actionguard-experiments/adaptive-v1/scheduler/postgres_test.go",
+    "sha256": "db8a119aeebe8f07b56d6e576371b76949ecf689c778f88a21a1d481e38abe3f"
+  },
+  "references/native/scheduler/commit_proxy_test.go": {
+    "source": "actionguard-experiments/adaptive-v1/scheduler/commit_proxy_test.go",
+    "sha256": "b2ef235f9642c2efaa918106664a2af8f113d382b6cf3d2cc6bd46a35c761e41"
+  },
+  "references/native/scheduler/scheduler.go": {
+    "source": "actionguard-experiments/adaptive-v1/scheduler/scheduler.go",
+    "sha256": "804afdc5ac7d763ee9a48c47eb91c7a89e67e97e2d4490afd5db1749d26d5f86"
+  },
+  "references/native/scheduler/composition.go": {
+    "source": "actionguard-experiments/adaptive-v1/scheduler/composition.go",
+    "sha256": "f20f41824e6f4ac845cee5df13a49c7dd3a3d1d81431497434159fa0ce2fc3b5"
+  },
+  "references/native/expr/audit_test.go": {
+    "source": "actionguard-experiments/adaptive-v1/expr/audit_test.go",
+    "sha256": "dfbcad54cdf3268995ef749eddc49c032827de94ee4d11064722d2cd8abf5295"
+  },
+  "references/native/expr/expr.go": {
+    "source": "actionguard-experiments/adaptive-v1/expr/expr.go",
+    "sha256": "4cbbfe1ab0920f24e155a4a1b8f757803ea4de44aa14f86ef4a036289474b8ce"
+  },
+  "references/native/expr/expr_test.go": {
+    "source": "actionguard-experiments/adaptive-v1/expr/expr_test.go",
+    "sha256": "8103bda90fbc38d4059ef8e27627c31b77037c865b100f7f06d5935389a5ac9d"
+  },
+  "references/native/indexed/process_test.go": {
+    "source": "actionguard-experiments/adaptive-v1/indexed/process_test.go",
+    "sha256": "9cfb8935fb0e5c489c22947067496705abe3ac0e464014de2cc9800b4dbddff1"
+  },
+  "references/native/indexed/index.go": {
+    "source": "actionguard-experiments/adaptive-v1/indexed/index.go",
+    "sha256": "61bdc232f112875024bd5684e82ef831dc386302b43f31b38379662e9f1f2cbb"
+  },
+  "references/native/indexed/scheduler_test.go": {
+    "source": "actionguard-experiments/adaptive-v1/indexed/scheduler_test.go",
+    "sha256": "602571f7ba3506d7460d37e7aac7a38c3292cfefa7584a88dd952b439c9a98b4"
+  },
+  "references/native/indexed/composition_unknown_test.go": {
+    "source": "actionguard-experiments/adaptive-v1/indexed/composition_unknown_test.go",
+    "sha256": "75b0ebb4ca2a2e6faeb2707ad581ee5ea6416abba38c2547fc0edb88567587bc"
+  },
+  "references/native/indexed/index_review_adapter.go": {
+    "source": "actionguard-experiments/adaptive-v1/indexed/index_review_adapter.go",
+    "sha256": "c51f3ab08f802b3a3e39ed476316fdc2f6a1af02b35a56e82371c87e75abe6fe"
+  },
+  "references/native/indexed/composition_process_test.go": {
+    "source": "actionguard-experiments/adaptive-v1/indexed/composition_process_test.go",
+    "sha256": "4b99b72b97f13cb2f53fa7e83b03607020740b99140dcbf6d3dd6754c27ed5de"
+  },
+  "references/native/indexed/index_test.go": {
+    "source": "actionguard-experiments/adaptive-v1/indexed/index_test.go",
+    "sha256": "7171759a4a5655aa13cda69d69bf93ed8ffc6e07c396db9a274964c975725a05"
+  },
+  "references/native/indexed/composition_select_test.go": {
+    "source": "actionguard-experiments/adaptive-v1/indexed/composition_select_test.go",
+    "sha256": "2840246ccdd4bdbc5456acf085a14019cb6034b603248c6d78e1baeee7ff8b33"
+  },
+  "references/native/indexed/composition_matrix_test.go": {
+    "source": "actionguard-experiments/adaptive-v1/indexed/composition_matrix_test.go",
+    "sha256": "5d976cc463d05e24818247db15edfe765f01c966b50ae8d066b126deb4a44b34"
+  },
+  "references/native/indexed/differential_test.go": {
+    "source": "actionguard-experiments/adaptive-v1/indexed/differential_test.go",
+    "sha256": "71189edcd25ef33bd61faad46a49ace7c5cd311b3e167407fd6a68f100813dac"
+  },
+  "references/native/indexed/composition_peers_test.go": {
+    "source": "actionguard-experiments/adaptive-v1/indexed/composition_peers_test.go",
+    "sha256": "6102a8fa661d4883acc058b9ff87f77a785a6ec8a57d4c1109e2fe90068dd3f2"
+  },
+  "references/native/indexed/index_postgres_test.go": {
+    "source": "actionguard-experiments/adaptive-v1/indexed/index_postgres_test.go",
+    "sha256": "b83bddfe13a2a921c384da9a957550f2b8751bf42aba5d5815609ac8870e30ec"
+  },
+  "references/native/indexed/composition_cancel_test.go": {
+    "source": "actionguard-experiments/adaptive-v1/indexed/composition_cancel_test.go",
+    "sha256": "3269de37b81d5f58b2590d3f7c99335936ede6c142fac6b2f7d6c2ebd8f7698d"
+  },
+  "references/native/indexed/postgres_test.go": {
+    "source": "actionguard-experiments/adaptive-v1/indexed/postgres_test.go",
+    "sha256": "66a651a91384bec235b058cc91b10359b20cfeb3edb568b90773884b9f0227d5"
+  },
+  "references/native/indexed/composition_progress_test.go": {
+    "source": "actionguard-experiments/adaptive-v1/indexed/composition_progress_test.go",
+    "sha256": "3f9e47938c71c6742dcac37e13fc50b424fcd87411a7089d4988a6dde4658ec1"
+  },
+  "references/native/indexed/composition_identity_test.go": {
+    "source": "actionguard-experiments/adaptive-v1/indexed/composition_identity_test.go",
+    "sha256": "d26b3c77e7e62bc3b1bea4d2c7932990e745fa53d01ec794aadbcdacb3af88c6"
+  },
+  "references/native/indexed/commit_proxy_test.go": {
+    "source": "actionguard-experiments/adaptive-v1/indexed/commit_proxy_test.go",
+    "sha256": "b6353fafff77761dffcfa9bc570ef4220d67674fcae28974f186a8236332b6a5"
+  },
+  "references/native/indexed/composition_intervals_test.go": {
+    "source": "actionguard-experiments/adaptive-v1/indexed/composition_intervals_test.go",
+    "sha256": "810154624ffec484f2fe0e7c3ad3f2f0ddcb885f1ee88d46701b0a863be8cf92"
+  },
+  "references/native/indexed/scheduler.go": {
+    "source": "actionguard-experiments/adaptive-v1/indexed/scheduler.go",
+    "sha256": "2c8df7de29172d4b236f1c21c72bc437ec2aa288097c92e4896e5f90e4cc2a5f"
+  },
+  "references/native/indexed/composition.go": {
+    "source": "actionguard-experiments/adaptive-v1/indexed/composition.go",
+    "sha256": "95656fcf66ef39dc4677f15bb12334c2c04fd6543134db4b86c770dde035b854"
+  },
+  "references/native/conflict/action.go": {
+    "source": "actionguard-experiments/adaptive-v1/conflict/action.go",
+    "sha256": "52cf0b71561659be782c2e66c7ade453c747a20b659bacbf75317c1319d21de3"
+  },
+  "references/native/conflict/boundary_test.go": {
+    "source": "actionguard-experiments/adaptive-v1/conflict/boundary_test.go",
+    "sha256": "1cd59b765f694a447e7d35e459b35ee7b14edb56ddd41c88852368c0b5e0c8a2"
+  },
+  "references/native/conflict/graph.go": {
+    "source": "actionguard-experiments/adaptive-v1/conflict/graph.go",
+    "sha256": "e382cb82d96c63f4ccc0710f5ea1edc372115d470557751b9fbffde5c1180f30"
+  },
+  "references/native/conflict/classify.go": {
+    "source": "actionguard-experiments/adaptive-v1/conflict/classify.go",
+    "sha256": "68a712be790a78ab65564bf777c9383de56c790ec01215e40ffd0d217690858a"
+  },
+  "references/native/conflict/soundness_test.go": {
+    "source": "actionguard-experiments/adaptive-v1/conflict/soundness_test.go",
+    "sha256": "46ce1d30009aa5d05a86441a8c3e4fb336b56542e4195ee4431473821ad70529"
+  },
+  "references/native/conflict/conflict_test.go": {
+    "source": "actionguard-experiments/adaptive-v1/conflict/conflict_test.go",
+    "sha256": "09a973ec23156b891e2fdd6bfee06f62edf8100832754bba189007a53cdd4424"
+  },
+  "references/native/postgres/transport.go": {
+    "source": "actionguard-experiments/adaptive-v1/postgres/transport.go",
+    "sha256": "2fa0921abf94316808cfad221dc043a9e8803d789e8a5ee9fc187fe45d3ac8c0"
+  },
+  "references/native/postgres/fixtures_test.go": {
+    "source": "actionguard-experiments/adaptive-v1/postgres/fixtures_test.go",
+    "sha256": "a6f9ba41845a416fd56dd64bed05046285a6c325f06768f0450afb57dda0231c"
+  },
+  "references/native/postgres/adversarial_domains_test.go": {
+    "source": "actionguard-experiments/adaptive-v1/postgres/adversarial_domains_test.go",
+    "sha256": "435e82c68ce18f70cae4d2b77cb1682f5e68a09181b9d5f2756e6d56e1907e24"
+  },
+  "references/native/postgres/prelock_business.go": {
+    "source": "actionguard-experiments/adaptive-v1/postgres/prelock_business.go",
+    "sha256": "0cadac82e304ab9a3dd807a2852bee50e5abf9250405082e183e6de5168423a6"
+  },
+  "references/native/postgres/admission_v2_integration_test.go": {
+    "source": "actionguard-experiments/adaptive-v1/postgres/admission_v2_integration_test.go",
+    "sha256": "56ad354bc8cde694850865d58f3a9d079dee54cd3d53e434a20408bfaad8bd19"
+  },
+  "references/native/postgres/prelock_accounting_test.go": {
+    "source": "actionguard-experiments/adaptive-v1/postgres/prelock_accounting_test.go",
+    "sha256": "1031c7cfe9c409ba4b8a48edb2670d1ee9ea170a31d39561ebbff4b0137bf4e9"
+  },
+  "references/native/postgres/errors_test.go": {
+    "source": "actionguard-experiments/adaptive-v1/postgres/errors_test.go",
+    "sha256": "a6cfff017d45c839170ccb15a08f726ef09c10231283f7111dd1c1803a8a57b5"
+  },
+  "references/native/postgres/admission_v2_process_test.go": {
+    "source": "actionguard-experiments/adaptive-v1/postgres/admission_v2_process_test.go",
+    "sha256": "486f8826e6f46598ec9d83f51afb764f09b1778459daef680b837496c641c7f1"
+  },
+  "references/native/postgres/business_v2.go": {
+    "source": "actionguard-experiments/adaptive-v1/postgres/business_v2.go",
+    "sha256": "073ab7416760fef5fbf986bfa1fd63b6c4198fd596370af2b2b2e6204462408b"
+  },
+  "references/native/postgres/plan.go": {
+    "source": "actionguard-experiments/adaptive-v1/postgres/plan.go",
+    "sha256": "26dfb47f06578a7d341c1029d4252130a6b113d3d3826e078d7c8dd1b75b3c51"
+  },
+  "references/native/postgres/db.go": {
+    "source": "actionguard-experiments/adaptive-v1/postgres/db.go",
+    "sha256": "802304abe122a74a95d6475b2a0a058a0d022561f135e1a4292cf8bd1dbc1a9a"
+  },
+  "references/native/postgres/prelock_execute.go": {
+    "source": "actionguard-experiments/adaptive-v1/postgres/prelock_execute.go",
+    "sha256": "0139fcf8008f405017e74782d745cba0ced2fac4f3e66c8e3c5117f844465203"
+  },
+  "references/native/postgres/composition_select_test.go": {
+    "source": "actionguard-experiments/adaptive-v1/postgres/composition_select_test.go",
+    "sha256": "874e80968552ad80c51f13ed2750a7eb2dda0ea3c39a346079f7fe4c8d49efdf"
+  },
+  "references/native/postgres/adversarial_reconcile_test.go": {
+    "source": "actionguard-experiments/adaptive-v1/postgres/adversarial_reconcile_test.go",
+    "sha256": "a1e49039e49e2ad4c19c25f3f7fa612879268a555b422b87005820821ca5df3a"
+  },
+  "references/native/postgres/calibration_hooks.go": {
+    "source": "actionguard-experiments/adaptive-v1/postgres/calibration_hooks.go",
+    "sha256": "17b7b2a12890d605878d09a496d80b746c7c8007a0d780a8ba708675c6718f95"
+  },
+  "references/native/postgres/adversarial_environment_test.go": {
+    "source": "actionguard-experiments/adaptive-v1/postgres/adversarial_environment_test.go",
+    "sha256": "e9ff31d9f534195c050e674bcc744f956a5e8fd717ca51633fe75af03d4ab74f"
+  },
+  "references/native/postgres/adversarial_controls_test.go": {
+    "source": "actionguard-experiments/adaptive-v1/postgres/adversarial_controls_test.go",
+    "sha256": "516e2d940141bcd6ffb1fd1e74871a0275e4747c43b417a8f222267d67c31342"
+  },
+  "references/native/postgres/phase4_restart_test.go": {
+    "source": "actionguard-experiments/adaptive-v1/postgres/phase4_restart_test.go",
+    "sha256": "1d4f250c97817438e5ca6114b3c252b46c382b97739e5a2fdaba359c5b9c4a0c"
+  },
+  "references/native/postgres/validation_v2.go": {
+    "source": "actionguard-experiments/adaptive-v1/postgres/validation_v2.go",
+    "sha256": "efea3b470d8eadcb00132d079d1a33d0c32eb23de9f5f833a9ce260abd5a620b"
+  },
+  "references/native/postgres/uncertainty_test.go": {
+    "source": "actionguard-experiments/adaptive-v1/postgres/uncertainty_test.go",
+    "sha256": "abaf88d105114cb6c2e89198a1309dc839436e7da161add5ecc8d986d2e31ebe"
+  },
+  "references/native/postgres/execute.go": {
+    "source": "actionguard-experiments/adaptive-v1/postgres/execute.go",
+    "sha256": "b25ba46eb3c8360ad2c90982e722845f948023cac1f96635f4022aaeee9f376b"
+  },
+  "references/native/postgres/fixtures_regression_test.go": {
+    "source": "actionguard-experiments/adaptive-v1/postgres/fixtures_regression_test.go",
+    "sha256": "7be1f334744b87c62ed900886625d2f50df907b05b8ffd5a2b147f327f8a4ad3"
+  },
+  "references/native/postgres/composition_execute.go": {
+    "source": "actionguard-experiments/adaptive-v1/postgres/composition_execute.go",
+    "sha256": "ae05ef8358710f0de3b375cf888d3fdfd393479bef062cf1a6e335b2d7bc37c9"
+  },
+  "references/native/postgres/adversarial_metadata_test.go": {
+    "source": "actionguard-experiments/adaptive-v1/postgres/adversarial_metadata_test.go",
+    "sha256": "0d2192143a35117350d45e3014bc4ca59731abd76591d0808a545eca56b9adc3"
+  },
+  "references/native/postgres/admin.go": {
+    "source": "actionguard-experiments/adaptive-v1/postgres/admin.go",
+    "sha256": "aafd4bbb709161c5e59be0f9fc619ae41403b9b4ed88bfd48eae8eb32fb4c6f3"
+  },
+  "references/native/postgres/plan_test.go": {
+    "source": "actionguard-experiments/adaptive-v1/postgres/plan_test.go",
+    "sha256": "64d7ebea68aadfe3060508375c173d0100bb46e7c519787298283c6b366cd4a8"
+  },
+  "references/native/postgres/admission_v2.go": {
+    "source": "actionguard-experiments/adaptive-v1/postgres/admission_v2.go",
+    "sha256": "98435b69475d6a7c6ac7129e1fc0fdbfa5c4abfc483cee3e15dba3bc1db6ff0d"
+  },
+  "references/native/postgres/schema.go": {
+    "source": "actionguard-experiments/adaptive-v1/postgres/schema.go",
+    "sha256": "0c5c0d92c0c38ba2a4d3ebc1ffc008be3888bb77a3d7012821edad44453608e0"
+  },
+  "references/native/postgres/restart_process_test.go": {
+    "source": "actionguard-experiments/adaptive-v1/postgres/restart_process_test.go",
+    "sha256": "89b7a11ac74e6e25f39ac62f7c46536f2f83cd187a6ac2ba6653cd6def5d4965"
+  },
+  "references/native/postgres/adversarial_restart_test.go": {
+    "source": "actionguard-experiments/adaptive-v1/postgres/adversarial_restart_test.go",
+    "sha256": "03e20792371c25160dbb3a71614337bcf618209133bec2322f213dc482f2512e"
+  },
+  "references/native/postgres/integration_test.go": {
+    "source": "actionguard-experiments/adaptive-v1/postgres/integration_test.go",
+    "sha256": "e22e7ef03da1fe219a1ee98e9f02d655816727a776123a01a63a3ad275e42c2b"
+  },
+  "references/native/postgres/adversarial_faults_test.go": {
+    "source": "actionguard-experiments/adaptive-v1/postgres/adversarial_faults_test.go",
+    "sha256": "dd85ea0ce6add634b607db10bcf6c47fa85c0a48f12347313e580280f2899ebe"
+  },
+  "references/native/postgres/adversarial_test.go": {
+    "source": "actionguard-experiments/adaptive-v1/postgres/adversarial_test.go",
+    "sha256": "7222c6a36c78d0c750911db39c0b958a85c1f70276d7499d179b03e3dbe5483a"
+  },
+  "references/native/postgres/phase4_trace_test.go": {
+    "source": "actionguard-experiments/adaptive-v1/postgres/phase4_trace_test.go",
+    "sha256": "adb85ea4054008dd85464cd5aa30c6dad94fb35def05858db9fea7424a5fc22e"
+  },
+  "references/native/postgres/index_failure_observer_test.go": {
+    "source": "actionguard-experiments/adaptive-v1/postgres/index_failure_observer_test.go",
+    "sha256": "2a9f3b5d925d99d99b9b23da96422ce0742b58e299e6fe34153fbc6ae341eaf6"
+  },
+  "references/native/postgres/interleavings_test.go": {
+    "source": "actionguard-experiments/adaptive-v1/postgres/interleavings_test.go",
+    "sha256": "db9bd11712bf00dd75c40e90b388b49e3dd7c7794df83e3d5aabc4c71696d4ef"
+  },
+  "references/native/postgres/validation_v2_test.go": {
+    "source": "actionguard-experiments/adaptive-v1/postgres/validation_v2_test.go",
+    "sha256": "a85d0a6a68bf6180858a9a683e25f55a6dcdf3508b572ac4a3751c05d1aee462"
+  },
+  "references/native/postgres/privileges.go": {
+    "source": "actionguard-experiments/adaptive-v1/postgres/privileges.go",
+    "sha256": "08054f49febbbe512da19b502fc193c192a6a5d8c606a5c5e26191f9b52b518f"
+  },
+  "references/native/postgres/prelock_gates_test.go": {
+    "source": "actionguard-experiments/adaptive-v1/postgres/prelock_gates_test.go",
+    "sha256": "bae2149b2501ba79e6891567fa1ddec89e65248ee3d8432bc50b19f583ae2be1"
+  },
+  "references/native/postgres/index_failure_replay_test.go": {
+    "source": "actionguard-experiments/adaptive-v1/postgres/index_failure_replay_test.go",
+    "sha256": "2b99e1f0224c30cbb4a5f81d929ed11961da7cd6ccdd29c3da1e9fa0cbee8b57"
+  },
+  "references/native/postgres/validation_v2_integration_test.go": {
+    "source": "actionguard-experiments/adaptive-v1/postgres/validation_v2_integration_test.go",
+    "sha256": "987bda8d509fe00686395a773fb803ea142ea751194f8e5743d7d56fd29bbffd"
+  },
+  "references/native/postgres/prelock_gates.go": {
+    "source": "actionguard-experiments/adaptive-v1/postgres/prelock_gates.go",
+    "sha256": "d2d788b6c57a58d628d7a68e1d3a8f81416acbfe21121acb298284e5250c7714"
+  },
+  "references/native/postgres/admission_v2_test.go": {
+    "source": "actionguard-experiments/adaptive-v1/postgres/admission_v2_test.go",
+    "sha256": "7b98c16c4236391384951331a8c694fbb5ec63d172767ffa06ff8e62e0ea5d8b"
+  },
+  "references/native/postgres/index_failure_transport_test.go": {
+    "source": "actionguard-experiments/adaptive-v1/postgres/index_failure_transport_test.go",
+    "sha256": "e2c8e6770d587a66adfce77d3207c0d67693e014c1f6c0c960780482f42e101c"
+  },
+  "references/native/postgres/prelocktestdata/gate-vectors.json": {
+    "source": "actionguard-experiments/adaptive-v1/postgres/prelocktestdata/gate-vectors.json",
+    "sha256": "ca9e6e5726e5c4314f984c2bd60701be2950facbeec29f4d5c8d9b546d83f13f"
+  },
+  "references/native/examples/counter.ir.json": {
+    "source": "actionguard-experiments/adaptive-v1/examples/counter.ir.json",
+    "sha256": "2f6fe46779fb5ae1693a40a1d1db9d9eb7786ec12ef808b01a8c56d40a7bdfb8"
+  },
+  "references/native/examples/counter.sha256": {
+    "source": "actionguard-experiments/adaptive-v1/examples/counter.sha256",
+    "sha256": "24b0ce14fa49ae329a638013862570dac32e01b3eb0c3a84da54d821f25696ab"
+  },
+  "references/native/examples/valid/counter.json": {
+    "source": "actionguard-experiments/adaptive-v1/examples/valid/counter.json",
+    "sha256": "9738929c0d2bcfad80b3f51e53cac77a7c379934a5d391bc03c955bb9b563b5c"
+  },
+  "references/native/examples/valid/appointment.json": {
+    "source": "actionguard-experiments/adaptive-v1/examples/valid/appointment.json",
+    "sha256": "96ddc034177a71ddb124965626296c3ae65c02786a25286423592aaeedc92b73"
+  },
+  "references/native/examples/invalid/counter_type_mismatch.json": {
+    "source": "actionguard-experiments/adaptive-v1/examples/invalid/counter_type_mismatch.json",
+    "sha256": "404ca2be5e734f3c8c4305573eca7b66fdf0c26f4580db1ce9b98354945100d3"
+  },
+  "references/native/examples/invalid/duplicate_member.json": {
+    "source": "actionguard-experiments/adaptive-v1/examples/invalid/duplicate_member.json",
+    "sha256": "f24f5bab0c237e68b0ebbf756e1dc7044e2ec62f1458902a1c68653f4bff7de7"
+  },
+  "references/native/examples/invalid/ambiguous_identity.json": {
+    "source": "actionguard-experiments/adaptive-v1/examples/invalid/ambiguous_identity.json",
+    "sha256": "bfdae232fd6e44998f8450877687c7fd1005436c9b26503deafee960faaff5d8"
+  },
+  "references/native/examples/invalid/unsupported_sql.json": {
+    "source": "actionguard-experiments/adaptive-v1/examples/invalid/unsupported_sql.json",
+    "sha256": "c120332b9dac72a569241b1abe0752fe1e39e6efb310d970f6d5b89778390d15"
+  },
+  "references/native/examples/invalid/reversed_interval.json": {
+    "source": "actionguard-experiments/adaptive-v1/examples/invalid/reversed_interval.json",
+    "sha256": "1ff19a1cdcda9ea576b9ef2125096c60eecc426d67459b7f34146d64b1c9ca5c"
+  },
+  "references/native/resource/resource.go": {
+    "source": "actionguard-experiments/adaptive-v1/resource/resource.go",
+    "sha256": "c4d4040dadd6022df80c15485e05ed394b067ce239d5655cc9c34143384c26c0"
+  },
+  "references/native/resource/resource_test.go": {
+    "source": "actionguard-experiments/adaptive-v1/resource/resource_test.go",
+    "sha256": "b65f0bfc1bfb9f09b7498cedd55fdd49fa0b099b6eeb159892a62b0ba803bb09"
+  },
+  "references/native/compiler/compiler.go": {
+    "source": "actionguard-experiments/adaptive-v1/compiler/compiler.go",
+    "sha256": "891847bf0a4734bbd7935086b7bda38b5f6b74c4efbd28ae09077a75a39d631f"
+  },
+  "references/native/compiler/compiler_test.go": {
+    "source": "actionguard-experiments/adaptive-v1/compiler/compiler_test.go",
+    "sha256": "01cc740094723da9800ad0b5d73391572642da965be6c39735754498405fdebd"
+  },
+  "references/native/compiler/audit_test.go": {
+    "source": "actionguard-experiments/adaptive-v1/compiler/audit_test.go",
+    "sha256": "cdd4673ef8f2b308518be9940e088f3509adcc3e9157da7d663289b8f33fb7db"
+  },
+  "references/native/compiler/regression_test.go": {
+    "source": "actionguard-experiments/adaptive-v1/compiler/regression_test.go",
+    "sha256": "c1b7329284dbce31bd216bfcb65e13abc86f41cff8f6a0f01953d174e3d24ddd"
+  },
+  "references/native/compiler/bind.go": {
+    "source": "actionguard-experiments/adaptive-v1/compiler/bind.go",
+    "sha256": "65bae01a95e50886e8c5c6b87b41bf1683bf978475914323c95b276a320f470e"
+  },
+  "references/native/adaptive/native_adversarial_test.go": {
+    "source": "actionguard-experiments/adaptive-v1/adaptive/native_adversarial_test.go",
+    "sha256": "c07be943601e8e7cab526644053db7c37c05b1818aa93e178096c3bf9bc89fd4"
+  },
+  "references/native/adaptive/backend.go": {
+    "source": "actionguard-experiments/adaptive-v1/adaptive/backend.go",
+    "sha256": "10b27add197ed42ed93379d838ba17e444188bd0d7701aa28f5d0b2dc184aa52"
+  },
+  "references/native/adaptive/engine_test.go": {
+    "source": "actionguard-experiments/adaptive-v1/adaptive/engine_test.go",
+    "sha256": "f9e46976917dfc041ee531c1b01d3bec219d80e1eee61e77d136ae76a0a8e181"
+  },
+  "references/native/adaptive/policy.go": {
+    "source": "actionguard-experiments/adaptive-v1/adaptive/policy.go",
+    "sha256": "97172132aa99ae6598b6a4a29295831247746d8fea065f9290915b25f8bcd6ff"
+  },
+  "references/native/adaptive/closure_fairness_test.go": {
+    "source": "actionguard-experiments/adaptive-v1/adaptive/closure_fairness_test.go",
+    "sha256": "376361ff4020949d675593c4afded6bf4b1aac6c832e098d65db380340a94da5"
+  },
+  "references/native/adaptive/closure_readguard_test.go": {
+    "source": "actionguard-experiments/adaptive-v1/adaptive/closure_readguard_test.go",
+    "sha256": "021ba8ef1262ba7863caecedecff7e0e5fc2cd708aca56e9c8361ec1d305cc79"
+  },
+  "references/native/adaptive/engine.go": {
+    "source": "actionguard-experiments/adaptive-v1/adaptive/engine.go",
+    "sha256": "559214bf23568dd608247f06fcdc2e4e723a427773c1dee3fd1332c4c4859ee2"
+  },
+  "references/native/adaptive/native_uncertainty_test.go": {
+    "source": "actionguard-experiments/adaptive-v1/adaptive/native_uncertainty_test.go",
+    "sha256": "810a3c5ba8e8fe12a79b40e5cdc9146164a444b9272a2b8497e60c624723b8aa"
+  },
+  "references/native/adaptive/postgres_test.go": {
+    "source": "actionguard-experiments/adaptive-v1/adaptive/postgres_test.go",
+    "sha256": "8745279bad48ac6c9accabccb0829af19b7c31dad5441d0337817c21c0225c0f"
+  },
+  "references/native/adaptive/closure_process_test.go": {
+    "source": "actionguard-experiments/adaptive-v1/adaptive/closure_process_test.go",
+    "sha256": "8393a8b1431ce1f703b53e9eaa0623a177e0fbc3a2d6e5007a61d327a2abd5a2"
+  },
+  "references/native/adaptive/commit_proxy_test.go": {
+    "source": "actionguard-experiments/adaptive-v1/adaptive/commit_proxy_test.go",
+    "sha256": "ee593423d53d62277c5c0768bb4ce383c777489ca81e6b0d2a044a67ee0220ab"
+  },
+  "references/native/adaptive/closure_quarantine_test.go": {
+    "source": "actionguard-experiments/adaptive-v1/adaptive/closure_quarantine_test.go",
+    "sha256": "9f07844286f9454216b40edf10e5a9e552770c010af81727c9592c0366a5b9c9"
+  },
+  "references/native/adaptive/postgres_fixture_test.go": {
+    "source": "actionguard-experiments/adaptive-v1/adaptive/postgres_fixture_test.go",
+    "sha256": "416a91581c715109c20003b14eee344d2ac732cfe9b9eed3a15f277a16688ea8"
+  },
+  "references/native/adaptive/closure_multiworker_test.go": {
+    "source": "actionguard-experiments/adaptive-v1/adaptive/closure_multiworker_test.go",
+    "sha256": "38cd4e00a5ee4e2ca5221e9b8606bc8f1c7e65dfcdf4c8b433f5f4e59fa4db0b"
+  },
+  "references/native/validation/phase4/native_lock_test.go": {
+    "source": "actionguard-experiments/adaptive-v1/validation/phase4/native_lock_test.go",
+    "sha256": "80daa57383784836264af524dcd6f91d7f7c70b6943a26391d1f9e32664c724f"
+  },
+  "references/native/validation/phase4/admission_diagnostics_test.go": {
+    "source": "actionguard-experiments/adaptive-v1/validation/phase4/admission_diagnostics_test.go",
+    "sha256": "32aa8311268847bf680bd33a3ce1d1f423aea5b115fd8114494a576c523a516b"
+  },
+  "references/native/validation/phase4/performance_unit_test.go": {
+    "source": "actionguard-experiments/adaptive-v1/validation/phase4/performance_unit_test.go",
+    "sha256": "6d86c5a40868c1f22dcd385984e22311a381f849527caceae2c0b7313c1a3ad1"
+  },
+  "references/native/validation/phase4/fixture_test.go": {
+    "source": "actionguard-experiments/adaptive-v1/validation/phase4/fixture_test.go",
+    "sha256": "5afe09c92ecd4d804abbac16d5c333918264de2d44f23ad4f071c034885b15cb"
+  },
+  "references/native/validation/phase4/performance_test.go": {
+    "source": "actionguard-experiments/adaptive-v1/validation/phase4/performance_test.go",
+    "sha256": "63d635a8da59651ca11e867169c6e1141a8629a0a869e413dfbb47464a272735"
+  },
+  "references/native/validation/phase4/baselines_test.go": {
+    "source": "actionguard-experiments/adaptive-v1/validation/phase4/baselines_test.go",
+    "sha256": "4573da0a1c0c1ee4c508740994c31d89ea0407d18cb8f8d79cc69b004e801f78"
+  },
+  "references/native/validation/phase4/cancellation_test.go": {
+    "source": "actionguard-experiments/adaptive-v1/validation/phase4/cancellation_test.go",
+    "sha256": "443e1c7758b82d22cfec0d81248e12909d22255de6f7e18f15a44ae228a34cf3"
+  },
+  "references/native/validation/phase4/recording_capacity_test.go": {
+    "source": "actionguard-experiments/adaptive-v1/validation/phase4/recording_capacity_test.go",
+    "sha256": "5be8b6cc5a0230cde403d1b6abdb81104cf6212c0514df47f74bbb2026e01cf9"
+  },
+  "references/native/validation/oracle/oracle_test.go": {
+    "source": "actionguard-experiments/adaptive-v1/validation/oracle/oracle_test.go",
+    "sha256": "d4fd1befc04b5634f0ec0a282b5a88a250799c2842cc008af894fd68fd3bfb99"
+  },
+  "references/native/validation/oracle/oracle.go": {
+    "source": "actionguard-experiments/adaptive-v1/validation/oracle/oracle.go",
+    "sha256": "403e9052802617edf5efe2bf48d04d149e12c671765a5fe342a1f8736173a126"
+  },
+  "recovery/go.mod": {
+    "source": "actionguard-experiments/recovery-v1/go.mod",
+    "sha256": "37e3277bb08579abef1984da37d3d8adaf65fefe1371b9d424dae8a5bcc5d1b9"
+  },
+  "recovery/go.sum": {
+    "source": "actionguard-experiments/recovery-v1/go.sum",
+    "sha256": "c53dd01640f9a6190b5f09402f13d0ec5f199b2a6a3f673bb885ed308593e955"
+  },
+  "recovery/recoverydocs/CRITICAL-REVIEW.md": {
+    "source": "actionguard-experiments/recovery-v1/recoverydocs/CRITICAL-REVIEW.md",
+    "sha256": "449d2021a3cdc8b4f284fd4819de4f2a27dd85041db4e7631d502c9ea81c931d"
+  },
+  "recovery/recoverydocs/ARCHITECTURE.md": {
+    "source": "actionguard-experiments/recovery-v1/recoverydocs/ARCHITECTURE.md",
+    "sha256": "54c7a1b688dee704dafea972622801811fc41bc75f23357cf269135802b0bfb8"
+  },
+  "recovery/recovery/fixture_names_test.go": {
+    "source": "actionguard-experiments/recovery-v1/recovery/fixture_names_test.go",
+    "sha256": "c46a1abbe9b90a4258d741d6c5f4c084a62af7c7040c16ff0831414b8470acb3"
+  },
+  "recovery/recovery/worker.go": {
+    "source": "actionguard-experiments/recovery-v1/recovery/worker.go",
+    "sha256": "77fbe87746cedcbed716059fa470a44291317da6b2a976ca646d332ef5d2fd5f"
+  },
+  "recovery/recovery/owned_restart_test.go": {
+    "source": "actionguard-experiments/recovery-v1/recovery/owned_restart_test.go",
+    "sha256": "50aca8267551bd1c65b16fa7865235bd45d73291cc07a13403c2a87b724f25e4"
+  },
+  "recovery/recovery/worker_test.go": {
+    "source": "actionguard-experiments/recovery-v1/recovery/worker_test.go",
+    "sha256": "700bc9d4fe91a1b2f82a46e1110776a34e203b724cf0548d6d6e60d8077d8db7"
+  },
+  "recovery/recovery/postgres_test.go": {
+    "source": "actionguard-experiments/recovery-v1/recovery/postgres_test.go",
+    "sha256": "b3cdc5ff9a446c8db1000fb5416c603d83266460abf6f51d678e0b3ebdd2d776"
+  },
+  "recovery/recoveryscripts/models.py": {
+    "source": "actionguard-experiments/recovery-v1/recoveryscripts/models.py",
+    "sha256": "86fe2b28e376b7f33e51de294de1f60cfe36de031cd18a407cadc1b74e895fee"
+  },
+  "recovery/recoveryformal/broken-stale.cfg": {
+    "source": "actionguard-experiments/recovery-v1/recoveryformal/broken-stale.cfg",
+    "sha256": "e8320d401bad6edf0bceda36c2450990aa1094db60da82293a0322ac26840658"
+  },
+  "recovery/recoveryformal/broken-premature.cfg": {
+    "source": "actionguard-experiments/recovery-v1/recoveryformal/broken-premature.cfg",
+    "sha256": "b20ed210cafca372b13a35d5dbb49f8209357db0c73c1391339ddc1d255de465"
+  },
+  "recovery/recoveryformal/broken-replay.cfg": {
+    "source": "actionguard-experiments/recovery-v1/recoveryformal/broken-replay.cfg",
+    "sha256": "a9287fe8eb681d974157b94f26d5fabd6550b7eef2914824a64ffa12602dd71e"
+  },
+  "recovery/recoveryformal/broken-goexit.cfg": {
+    "source": "actionguard-experiments/recovery-v1/recoveryformal/broken-goexit.cfg",
+    "sha256": "9997ebdd58b54c1db5f91d0b38a20fd8ceeffce5a7dbc149f30af0099a230abb"
+  },
+  "recovery/recoveryformal/observe.cfg": {
+    "source": "actionguard-experiments/recovery-v1/recoveryformal/observe.cfg",
+    "sha256": "ce02edec547dd12d0b071ed69f1b84054b66835236766b618d8a4615a082bbc8"
+  },
+  "recovery/recoveryformal/Lifecycle.tla": {
+    "source": "actionguard-experiments/recovery-v1/recoveryformal/Lifecycle.tla",
+    "sha256": "1a3c08ed852e5136f347315d8818961c255fcc63e45e6c88cb6492114d139c52"
+  },
+  "recovery/recoveryformal/broken-payload.cfg": {
+    "source": "actionguard-experiments/recovery-v1/recoveryformal/broken-payload.cfg",
+    "sha256": "b57d483da6830cdf6c1a007bd3f333464608e63047a06312d045d4b3dfa4822b"
+  },
+  "recovery/recoveryformal/Observe.tla": {
+    "source": "actionguard-experiments/recovery-v1/recoveryformal/Observe.tla",
+    "sha256": "954608cc1cfacda96c66c5a5c52dc0e6439fb2fa2062650b294214a6346a4e79"
+  },
+  "recovery/recoveryformal/lifecycle.cfg": {
+    "source": "actionguard-experiments/recovery-v1/recoveryformal/lifecycle.cfg",
+    "sha256": "caeaf18e43620f56dc8d4792312dae880d5a2112182e6272f219042af98952d3"
+  },
+  "recovery/recoveryformal/broken-absent.cfg": {
+    "source": "actionguard-experiments/recovery-v1/recoveryformal/broken-absent.cfg",
+    "sha256": "953d1806fb438d8bea5cfed789ea0eb1bf1421807510226f3fa21b25c02f10c8"
+  },
+  "sdk/client.test.mjs": {
+    "source": "actionguard-experiments/api-sdk-research/sdk/client.test.mjs",
+    "sha256": "98c525e8a1f856024b864b742e2748312a6baccc9847c1881282845c79077881"
+  },
+  "sdk/package.json": {
+    "source": "actionguard-experiments/api-sdk-research/sdk/package.json",
+    "sha256": "96530eee1bb2efc12f48bb420829dff8f04a855aa3072feaa41a50ab1ceb17d7"
+  },
+  "sdk/client.ts": {
+    "source": "actionguard-experiments/api-sdk-research/sdk/client.ts",
+    "sha256": "5e8ab1dd03dbaec67eefeb7106de23a48adbb57e64a8607b886827ec8ad5a45b"
+  },
+  "sdk/tsconfig.json": {
+    "source": "actionguard-experiments/api-sdk-research/sdk/tsconfig.json",
+    "sha256": "134badf763c6a50ab920ab7b7121a6618aaaeabe29c52a6d9baf74a0eb10488e"
+  },
+  "sdk/client.types.ts": {
+    "source": "actionguard-experiments/api-sdk-research/sdk/client.types.ts",
+    "sha256": "6112a3e2a0f7629d520142b07928eafcca8b81276d67e1c4af936ed2fc9ca2bf"
+  },
+  "sdk/native-example.mjs": {
+    "source": "actionguard-experiments/api-sdk-research/sdk/native-example.mjs",
+    "sha256": "547ce790e16925d907d2dc47414ca4a9ca2f917b921400073de8c2b1cd347fe2"
+  }
+}

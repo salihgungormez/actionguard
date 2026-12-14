@@ -1,0 +1,13 @@
+# Deferred comparisons — plan only
+
+`python3 scripts/benchmark_plan.py plan --output /tmp/actionguard-benchmark-plan.json` is executable planning and changes no database. `run` deliberately exits2BLOCKED. Frozen protocols/hypotheses/capacity files are byte-copied and hash-verified; no criterion is rewritten.
+
+47target configurations cover six baselines, historical AdmissionV2legacy direct,8standalone prelock/admission/policy compositions and32accepted-Core combinations separating native/no-file, native/durable-file, HTTPS/Go and HTTPS/SDK. Business-only B/C are non-equivalent; fixed-cohort versus raw backend behavior is explicit. No target is retroactively selected for favorable results.
+
+The full Cartesian design is a design space, not a practical authorized schedule. Exact plan includes toolchains,seeds,clients,pools,traffic,repetitions and setup-excluded estimates. A concrete staged confirmatory subset must be preregistered before examining comparisons. Missing candidate adapters, failed environmental/statistical qualification, collector capacity and queue-bound mismatches block execution. Do not run the original baseline-only profile as if it tested new candidate adapters.
+
+The frozen30scollector1,250,000record cap does not automatically cover60sconfirmatory windows. Prior22,190.6calls/s projects1,331,436records/60s even before headroom. New capacity/streaming-accounting design and independent validation are mandatory; no silent dropping/sampling. Retain failed runs and all outcomes, integer monotonic end-to-end timings, open-loop scheduled arrival times, run-level confidence intervals, P99sample/stability and ±5%instrumentation equivalence. Report regressions and H rejection honestly.
+
+Unattended plan after authorization: verify hashes and exact adapters; environmental CPU/memory/swap/thermal/storage preflight; estimate per-run and total disk with measured serialized record sizes; require reserve space; one campaign at a time; heartbeat/status files; terminate only owned children; stop and preserve evidence on disk/capacity/invariant/error; no automatic pruning. No deferred campaign has been launched. Phase4AFAILED/OPEN/UNSEALED;H1–H5UNTESTED.
+
+Additional hard gate: the service's4096unique-intention capacity cannot support high-rate30/60second fresh-identity campaigns. No key reuse, implicit deletion or raised capacity is allowed merely to obtain good measurements. A separately versioned durable-retention/streaming design with correctness and instrumentation qualification is required for those full-stack targets. Native no-file tiers remain a different cost/retention scope.

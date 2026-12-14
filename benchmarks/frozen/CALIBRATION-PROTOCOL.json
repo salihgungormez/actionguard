@@ -1,0 +1,100 @@
+{
+  "version": "actionguard.phase4a-calibration/v1",
+  "purpose": "Exploratory baseline calibration only; H1-H5 remain UNTESTED. Confirmatory PREREGISTRATION.json remains unchanged.",
+  "registered_before_measurements": true,
+  "strategies": {
+    "A": "sealed direct equivalent",
+    "B": "native v2 SERIALIZABLE business-only non-equivalent",
+    "C": "native v2 READ COMMITTED business-only non-equivalent",
+    "D": "global FIFO 1 lane equivalent",
+    "E": "coarse resource FIFO 16 lanes equivalent",
+    "F": "worker pool 16 lanes equivalent"
+  },
+  "profiles": {
+    "calibration": {
+      "modes": [
+        "counter_hot",
+        "independent",
+        "ranges_adjacent"
+      ],
+      "warmup_seconds": 2,
+      "measurement_seconds": 5,
+      "repetitions": 5
+    },
+    "performance": {
+      "modes": [
+        "counter_hot",
+        "independent",
+        "ranges_adjacent",
+        "ranges_overlap",
+        "mixed",
+        "multi",
+        "zipf"
+      ],
+      "warmup_seconds": 5,
+      "measurement_seconds": 30,
+      "repetitions": 5
+    }
+  },
+  "toolchains": [
+    "go123",
+    "current"
+  ],
+  "pool_open": 16,
+  "pool_idle": 8,
+  "clients": 16,
+  "queue_bound": 512,
+  "max_offers": 500000,
+  "seeds": [
+    20261209,
+    1,
+    417738,
+    20261210,
+    271828
+  ],
+  "order_seed": 441002,
+  "counter_initial": 500000,
+  "counter_max": 1000000,
+  "uniform_keys": 128,
+  "zipf": {
+    "s": 1.2,
+    "v": 1,
+    "keys": 128
+  },
+  "deltas": "alternate +1/-1 by offered index",
+  "reservation_semantics": "UTC microseconds [start,end); base 2026-12-09T12:00Z; adjacent: index seconds; overlap/mixed: floor(index/64) seconds",
+  "multi": "input-key counter then literal shared counter, same as accepted native v2 comparator; canonical native row prelocks",
+  "warmup": "separate fresh fixture; one run per cell immediately followed by fresh measured fixture; no reused business rows, receipts or identities",
+  "retry": {
+    "max_attempts": 20,
+    "linear_backoff_ms": 1,
+    "executor_deadline_seconds": 30,
+    "native_deadline": "Existing native-v2 helper inherits the 90-second fixture deadline, unlike the sealed per-Execute 30-second bound; native remains non-equivalent."
+  },
+  "traffic": "closed_loop initially; optional separately labeled open_loop with preregistered absolute rate, deterministic exponential scheduled arrivals; latency starts at scheduled arrival, late/overflow outcomes retained",
+  "instrumentation": "aggregate monotonic driver timing plus error-only events; no per-success SQL event stream. Separate five-pair overhead controls independent/A and ranges_adjacent/C, observed versus off. Diagnostic profile never used for definitive rates.",
+  "statistics": {
+    "unit": "independent measured run",
+    "bootstrap_resamples": 10000,
+    "bootstrap_seed": 99371,
+    "confidence": 0.95,
+    "minimum_repetitions": 5,
+    "recommended_repetitions": 10,
+    "unstable_if_cv_gt": 0.2,
+    "unstable_if_ci_relative_width_gt": 0.3,
+    "outliers": "Tukey 1.5 IQR flags retained; no silent exclusions",
+    "p99": "run-level paired bootstrap; fewer than 1000 calls per run flagged insufficient tail sample; no distribution-free tail precision claim"
+  },
+  "stability": "If CV>20% or median CI width>30% of median, report UNSTABLE and require an independent 10-repetition campaign with the same definitions; never pool incompatible configurations or silently stop after favorable samples.",
+  "selection": "Equivalent A/D/E/F only. Eligible baseline has correct state, no unknown/infrastructure/binding failures and zero exhaustion/cancellation/backpressure in every selected repetition. Select highest median committed rate; overlap/mixed also report completed and rejected rates. If uncertainty overlaps, report tied/inconclusive; never select B/C for equivalent H2/H3.",
+  "limits": "Pool4 not supported. Initial matrix is clients16,pool16 only. No advanced candidate, H1-H5 decision, or Phase4A seal from unexecuted data. Hardware/thermal/server settings are captured at runtime, not assumed. Open-loop rates cannot be chosen from candidate results.",
+  "environment_quality": "Retain every run. Thermal throttle warning, critical memory pressure or known competing workload interference marks quality review required; never silently exclude. Unsupported probes remain unavailable. No strongest-baseline or 4A seal before reviewing these records.",
+  "toolchain_versions": {
+    "go123": "go1.23.12",
+    "current": "go1.27.5"
+  },
+  "revision": 2,
+  "revision_reason": "Before any comparative non-race measurements: 30 seconds targets >=1000 samples at observed slower pilot rates; 500000 bounded pointer slots support declared open-loop rates with margin without preallocating unused records. No pilot or executor limits changed.",
+  "test_process_timeout_seconds": 150,
+  "test_process_timeout_justification": "Two fixtures, warmup5s + <=30s call drain, measurement30s + <=30s call drain, setup and bounded cleanup; this is not an executor retry/deadline change."
+}

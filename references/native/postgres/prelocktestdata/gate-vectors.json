@@ -1,0 +1,91 @@
+{
+  "status": "PROPOSED_CODEC_TEST_VECTORS_NOT_A_RUNTIME_IMPLEMENTATION",
+  "domain": "actionguard.resource-gate/v1",
+  "vectors": [
+    {
+      "name": "base",
+      "physical": {
+        "database": "123:456",
+        "catalog": "test",
+        "storage": "calendar",
+        "tenant": "tenant",
+        "tuple_hex": "000000010000000161"
+      },
+      "irrelevant_catalog_epoch": 1,
+      "preimage_hex": "616374696f6e67756172642e7265736f757263652d676174652f763100000000073132333a34353600000004746573740000000863616c656e6461720000000674656e616e7400000009000000010000000161",
+      "sha256": "734345d7ff2dcc69ff50efa167cead7528ad5e0780bba08bb6446ebf109b69f9",
+      "signed_gate_id": "8305558931802803305"
+    },
+    {
+      "name": "same_physical_new_epoch",
+      "physical": {
+        "database": "123:456",
+        "catalog": "test",
+        "storage": "calendar",
+        "tenant": "tenant",
+        "tuple_hex": "000000010000000161"
+      },
+      "irrelevant_catalog_epoch": 2,
+      "preimage_hex": "616374696f6e67756172642e7265736f757263652d676174652f763100000000073132333a34353600000004746573740000000863616c656e6461720000000674656e616e7400000009000000010000000161",
+      "sha256": "734345d7ff2dcc69ff50efa167cead7528ad5e0780bba08bb6446ebf109b69f9",
+      "signed_gate_id": "8305558931802803305"
+    },
+    {
+      "name": "other_tenant",
+      "physical": {
+        "database": "123:456",
+        "catalog": "test",
+        "storage": "calendar",
+        "tenant": "other",
+        "tuple_hex": "000000010000000161"
+      },
+      "irrelevant_catalog_epoch": 1,
+      "preimage_hex": "616374696f6e67756172642e7265736f757263652d676174652f763100000000073132333a34353600000004746573740000000863616c656e646172000000056f7468657200000009000000010000000161",
+      "sha256": "f66c1bab33143da7a01758140b07dfc94fc0390814bc5f982ce2614c236aada7",
+      "signed_gate_id": "-690146220784206425"
+    },
+    {
+      "name": "other_key",
+      "physical": {
+        "database": "123:456",
+        "catalog": "test",
+        "storage": "calendar",
+        "tenant": "tenant",
+        "tuple_hex": "000000010000000162"
+      },
+      "irrelevant_catalog_epoch": 1,
+      "preimage_hex": "616374696f6e67756172642e7265736f757263652d676174652f763100000000073132333a34353600000004746573740000000863616c656e6461720000000674656e616e7400000009000000010000000162",
+      "sha256": "c4a0fc6a940660ad4b29c9019582fcfded93e522799546d69df30cea11143f8a",
+      "signed_gate_id": "-4278142111321792339"
+    },
+    {
+      "name": "other_storage",
+      "physical": {
+        "database": "123:456",
+        "catalog": "test",
+        "storage": "credits",
+        "tenant": "tenant",
+        "tuple_hex": "000000010000000161"
+      },
+      "irrelevant_catalog_epoch": 1,
+      "preimage_hex": "616374696f6e67756172642e7265736f757263652d676174652f763100000000073132333a343536000000047465737400000007637265646974730000000674656e616e7400000009000000010000000161",
+      "sha256": "1321583d96cdc09483170257c49d5a95af359c4ba4fac9f103c4016621619b3a",
+      "signed_gate_id": "1378479982498398356"
+    }
+  ],
+  "sort_vector_input": [
+    "1",
+    "-9223372036854775808",
+    "0",
+    "-1",
+    "9223372036854775807",
+    "-1"
+  ],
+  "sort_vector_expected": [
+    "-9223372036854775808",
+    "-1",
+    "0",
+    "1",
+    "9223372036854775807"
+  ]
+}

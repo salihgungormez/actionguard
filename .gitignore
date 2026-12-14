@@ -1,0 +1,6 @@
+/evidence/
+/.dev-secrets/
+/.env
+**/__pycache__/
+*.test
+node_modules/
